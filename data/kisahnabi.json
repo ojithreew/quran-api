@@ -1,0 +1,511 @@
+[
+  {
+    "id": 1,
+    "slug": "nabi-adam-as",
+    "title": "Nabi Adam AS",
+    "arabic": "آدَمُ",
+    "era": "Awal penciptaan manusia",
+    "location": "Surga, lalu Bumi",
+    "summary": "Manusia pertama dan khalifah pertama di muka bumi yang diciptakan Allah dari tanah.",
+    "story": "Allah SWT memberitahu para malaikat bahwa Dia akan menciptakan seorang khalifah di bumi. Para malaikat sempat bertanya karena khawatir manusia akan membuat kerusakan dan menumpahkan darah, namun Allah menegaskan bahwa Dia mengetahui apa yang tidak mereka ketahui. Allah kemudian menciptakan Adam dari tanah, meniupkan ruh kepadanya, dan mengajarkan kepadanya nama-nama seluruh benda. Ketika para malaikat tidak mampu menyebutkan nama-nama tersebut, Adam dapat menyebutkannya atas izin Allah. Allah memerintahkan para malaikat dan jin untuk bersujud kepada Adam sebagai bentuk penghormatan. Semua malaikat taat, tetapi Iblis menolak karena kesombongannya; ia merasa lebih mulia karena diciptakan dari api sementara Adam dari tanah. Akibatnya, Iblis diusir dari surga dan bersumpah akan menyesatkan keturunan Adam hingga hari kiamat. Allah menciptakan Hawa sebagai pendamping Adam dan menempatkan keduanya di surga. Mereka dibolehkan menikmati segala kenikmatan surga kecuali mendekati satu pohon terlarang. Iblis terus menggoda keduanya dengan tipu daya bahwa pohon itu adalah pohon keabadian. Akhirnya Adam dan Hawa melanggar larangan tersebut. Begitu menyadari kesalahan mereka, keduanya segera bertaubat dengan penuh penyesalan dan memohon ampunan kepada Allah dengan doa 'Rabbana zalamna anfusana...'. Allah menerima taubat mereka, namun tetap menetapkan agar keduanya turun ke bumi untuk menjalani kehidupan sebagai ujian, membangun peradaban, dan menyebarkan tauhid kepada keturunan mereka. Dari Adam dan Hawa lahirlah Qabil, Habil, Syits, dan seluruh umat manusia. Nabi Adam mendidik anak-anaknya untuk menyembah Allah semata dan tetap menjaga ketaatan hingga akhir hayatnya.",
+    "lessons": [
+      "Kesombongan seperti sikap Iblis menjerumuskan pada pembangkangan dan kehinaan.",
+      "Manusia bisa keliru, tetapi pintu taubat selalu terbuka bagi siapa yang bersungguh-sungguh menyesal.",
+      "Ilmu pengetahuan adalah kemuliaan yang diberikan Allah kepada manusia."
+    ],
+    "quran_references": [
+      "QS. Al-Baqarah: 30-39",
+      "QS. Al-A'raf: 11-25",
+      "QS. Taha: 115-124"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 2,
+    "slug": "nabi-idris-as",
+    "title": "Nabi Idris AS",
+    "arabic": "إِدْرِيسُ",
+    "era": "Setelah Nabi Syits AS",
+    "location": "Babilonia dan Mesir Kuno (menurut tradisi sejarah)",
+    "summary": "Nabi yang dikenal sangat cerdas, tekun beribadah, dan diangkat Allah ke tempat yang tinggi.",
+    "story": "Nabi Idris AS adalah keturunan Nabi Syits AS dan termasuk nabi awal yang diutus Allah untuk membimbing manusia agar tetap berada di jalan tauhid. Dalam Al-Qur'an, Allah memuji Nabi Idris sebagai seorang yang sangat mencintai kebenaran (shiddiq) dan seorang nabi yang diangkat ke martabat yang tinggi. Ia hidup pada masa ketika sebagian manusia mulai melupakan ajaran Nabi Adam dan Nabi Syits, lalu terjerumus dalam kesesatan. Dengan kesabaran dan kebijaksanaan, Nabi Idris mengajak kaumnya kembali menyembah Allah semata, berbuat jujur, dan meninggalkan kezaliman. Menurut berbagai riwayat sejarah Islam, Idris dikenal sebagai orang yang tekun belajar, gemar menulis, serta memiliki keahlian dalam berbagai bidang kehidupan seperti menjahit pakaian, ilmu hitung, dan pengamatan bintang. Setiap kali menusukkan jarum saat menjahit, lisannya selalu basah dengan dzikir kepada Allah. Ketekunannya dalam beribadah dan menuntut ilmu membuatnya menjadi teladan bagi kaumnya. Meski menghadapi tantangan dari orang-orang yang enggan menerima nasihat, ia tetap teguh menyampaikan wahyu tanpa putus asa. Allah memuliakan Nabi Idris dengan mengangkat derajatnya ke tempat yang tinggi sebagai balasan atas keteguhan iman, kesabaran, dan pengabdiannya kepada Allah SWT.",
+    "lessons": [
+      "Kejujuran dan kecintaan pada kebenaran adalah sifat utama orang beriman.",
+      "Bekerja dengan keterampilan duniawi tetap bisa disertai dzikir dan ibadah.",
+      "Menuntut ilmu dan beribadah berjalan seiring dalam membangun peradaban."
+    ],
+    "quran_references": [
+      "QS. Maryam: 56-57",
+      "QS. Al-Anbiya: 85-86"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 3,
+    "slug": "nabi-nuh-as",
+    "title": "Nabi Nuh AS",
+    "arabic": "نُوحٌ",
+    "era": "Masa awal penyembahan berhala",
+    "location": "Mesopotamia / kawasan antara Sungai Tigris dan Eufrat",
+    "summary": "Rasul Ulul Azmi yang berdakwah ratusan tahun dan diselamatkan Allah bersama orang beriman melalui bahtera besar.",
+    "story": "Setelah berlalu banyak generasi dari Nabi Adam, manusia mulai menyembah patung-patung yang awalnya dibuat untuk mengenang orang saleh, seperti Wadd, Suwa', Yaghuts, Ya'uq, dan Nasr. Allah kemudian mengutus Nabi Nuh AS untuk mengembalikan kaumnya kepada tauhid. Nabi Nuh berdakwah siang dan malam, secara sembunyi-sembunyi maupun terang-terangan, selama 950 tahun. Namun, kaumnya tetap sombong. Mereka menutup telinga, menghina Nabi Nuh, dan menganggap para pengikutnya hanyalah orang-orang lemah dan miskin. Ketika Allah mewahyukan bahwa tidak akan ada lagi dari kaumnya yang mau beriman selain yang sudah beriman, Nabi Nuh berdoa memohon pertolongan dan agar orang-orang kafir tidak dibiarkan menyesatkan generasi berikutnya. Allah memerintahkan Nuh membuat sebuah bahtera besar di daratan. Kaumnya menertawakan dan mengejek Nuh setiap kali melewati proyek kapal tersebut, tetapi Nuh tetap bersabar menaati perintah Allah. Ketika waktunya tiba, air memancar dari bumi dan hujan turun sangat deras dari langit hingga terjadi banjir besar yang menenggelamkan daratan. Allah memerintahkan Nuh membawa masuk ke dalam bahtera orang-orang beriman dan sepasang dari setiap jenis hewan. Di tengah gelombang setinggi gunung, Nabi Nuh melihat putranya, Kan'an, yang menolak naik karena mengira ia dapat menyelamatkan diri ke puncak gunung. Kan'an pun tenggelam bersama orang-orang kafir. Nabi Nuh sempat bersedih dan berdoa untuk putranya, tetapi Allah menegaskannya bahwa ikatan sejati adalah iman dan amal saleh. Setelah banjir surut atas perintah Allah, bahtera berlabuh di Gunung Judi dan Nabi Nuh bersama orang beriman memulai kehidupan baru di bumi.",
+    "lessons": [
+      "Kesabaran dalam berdakwah dan memegang kebenaran tidak diukur dari banyaknya pengikut.",
+      "Kepatuhan mutlak kepada perintah Allah membawa keselamatan meski tampak tidak masuk akal di mata manusia.",
+      "Hubungan darah tidak menyelamatkan seseorang jika ia menolak keimanan."
+    ],
+    "quran_references": [
+      "QS. Hud: 25-49",
+      "QS. Nuh: 1-28",
+      "QS. Al-Ankabut: 14-15"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 4,
+    "slug": "nabi-hud-as",
+    "title": "Nabi Hud AS",
+    "arabic": "هُودٌ",
+    "era": "Setelah masa Nabi Nuh AS",
+    "location": "Al-Ahqaf (wilayah selatan Jazirah Arab)",
+    "summary": "Nabi yang diutus kepada Kaum 'Ad yang kuat dan sombong sebelum mereka dibinasakan angin kencang.",
+    "story": "Nabi Hud AS diutus oleh Allah kepada Kaum 'Ad yang tinggal di kawasan Al-Ahqaf. Kaum 'Ad dikenal memiliki tubuh yang kuat, tanah yang subur, serta kemampuan membangun gedung-gedung megah di dataran tinggi. Sayangnya, kemakmuran dan kekuatan fisik justru membuat mereka sombong dan menyembah berhala. Nabi Hud hadir dari tengah-tengah mereka sendiri untuk menyeru agar mereka hanya menyembah Allah, meninggalkan kesombongan, dan berlaku adil terhadap sesama. Ia mengingatkan bahwa Allah-lah yang telah menganugerahkan kekuatan, kekayaan, dan keturunan kepada mereka. Kaum 'Ad menolak dakwah tersebut dengan angkuh dan bahkan bertanya siapa yang lebih kuat daripada mereka. Mereka menuduh Nabi Hud kurang akal dan meminta azab jika benar ia seorang rasul. Nabi Hud tetap teguh menyampaikan pesan dan berserah diri sepenuhnya kepada Allah. Setelah berbagai peringatan diabaikan, Allah menurunkan musim kemarau panjang yang diikuti datangnya awan hitam. Kaum 'Ad awalnya bergembira karena mengira awan itu akan membawa hujan yang menyegarkan. Padahal, awan itu membawa azab berupa angin topan yang sangat dingin dan kencang yang berhembus selama tujuh malam delapan hari berturut-turut. Angin tersebut menghancurkan bangunan-bangunan megah mereka dan menumbangkan tubuh-tubuh mereka bagaikan batang kurma yang lapuk. Allah menyelamatkan Nabi Hud dan orang-orang beriman berkat rahmat-Nya.",
+    "lessons": [
+      "Kekuatan fisik, kekayaan, dan kemajuan bangunan tidak ada artinya di hadapan kekuasaan Allah.",
+      "Bersyukur atas nikmat berarti menaati Allah dan tidak berlaku zalim kepada sesama."
+    ],
+    "quran_references": [
+      "QS. Hud: 50-60",
+      "QS. Al-Haqqah: 6-8",
+      "QS. Al-Ahqaf: 21-25"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 5,
+    "slug": "nabi-shalih-as",
+    "title": "Nabi Shalih AS",
+    "arabic": "صَالِحٌ",
+    "era": "Setelah Kaum 'Ad",
+    "location": "Al-Hijr (Mada'in Shalih, barat laut Jazirah Arab)",
+    "summary": "Nabi yang diutus kepada Kaum Tsamud dengan mukjizat seekor unta betina sebagai ujian keimanan.",
+    "story": "Allah mengutus Nabi Shalih AS kepada Kaum Tsamud yang mendiami wilayah Al-Hijr. Sebagaimana Kaum 'Ad sebelumnya, Kaum Tsamud dikaruniai kemakmuran luar biasa dan keahlian memahat gunung-gunung batu menjadi rumah yang kokoh. Namun, mereka terjerumus dalam penyembahan berhala dan keangkuhan. Nabi Shalih mengajak kaumnya menyembah Allah semata dan mengingatkan mereka agar tidak membuat kerusakan di bumi. Sebelum diangkat menjadi nabi, Shalih dikenal sebagai sosok yang bijak dan dihormati, sehingga kaumnya terkejut ketika ia menyeru mereka meninggalkan kepercayaan nenek moyang. Untuk melemahkan dakwahnya, mereka menuntut mukjizat berupa seekor unta betina besar yang keluar dari batu karang. Atas izin Allah, mukjizat itu terwujud. Nabi Shalih kemudian berpesan tegas agar mereka membiarkan unta tersebut makan di bumi Allah, tidak menyakitinya, dan berbagi giliran air minum dengannya. Namun, rasa dengki dan kesombongan mendorong sembilan orang jahat dari Kaum Tsamud untuk bersekongkol menyembelih unta tersebut. Setelah kejadian itu, Nabi Shalih memperingatkan mereka agar bersenang-senang di rumah mereka selama tiga hari karena azab Allah pasti datang. Pada hari keempat, teriakan dahsyat dan gempa bumi mengguncang wilayah Al-Hijr hingga membinasakan kaum yang membangkang. Sementara itu, Nabi Shalih beserta para pengikutnya yang beriman diselamatkan oleh Allah SWT.",
+    "lessons": [
+      "Mukjizat yang nyata sekalipun tidak bermanfaat bagi hati yang dipenuhi kesombongan.",
+      "Melanggar amanah dan aturan Allah secara sengaja mengundang akibat yang berat."
+    ],
+    "quran_references": [
+      "QS. Hud: 61-68",
+      "QS. Asy-Syu'ara: 141-159",
+      "QS. Asy-Syams: 11-15"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 6,
+    "slug": "nabi-ibrahim-as",
+    "title": "Nabi Ibrahim AS",
+    "arabic": "إِبْرَاهِيمُ",
+    "era": "Setelah Kaum Tsamud",
+    "location": "Ur (Mesopotamia), Syam, Mesir, dan Makkah",
+    "summary": "Bapak para nabi dan Rasul Ulul Azmi yang teguh menentang berhala, selamat dari kobaran api, serta membangun Ka'bah.",
+    "story": "Nabi Ibrahim AS lahir di tengah masyarakat yang menyembah berhala dan benda-benda langit, bahkan ayahnya sendiri, Azar, membuat dan memperdagangkan patung. Sejak muda, Ibrahim merenungkan hakikat ketuhanan melalui pengamatan terhadap bintang, bulan, dan matahari yang semuanya terbit dan tenggelam, lalu menyimpulkan bahwa Tuhan sejati adalah Pencipta yang kekal dan tidak menyerupai makhluk. Ia menasihati ayahnya dengan lemah lembut agar meninggalkan penyembahan berhala, namun ditolak dengan keras. Pada suatu hari raya ketika penduduk kota keluar, Ibrahim menghancurkan berhala-berhala mereka dan menyisakan kapak di berhala terbesar sebagai sindiran logis. Kaumnya marah dan mengadili Ibrahim, lalu memutuskan membakarnya hidup-hidup dalam api raksasa. Atas izin Allah, api itu menjadi dingin dan menyelamatkan Ibrahim. Dakwahnya terus berlanjut hingga berhadapan dengan Raja Namrud yang mengklaim dirinya berkuasa atas hidup dan mati. Ibrahim kemudian berhijrah ke Syam dan Mesir, lalu atas perintah Allah menempatkan Hajar dan putranya Ismail di lembah tandus Makkah. Di usia lanjut, Allah mengujinya dengan mimpi menyembelih Ismail, dan keduanya lulus dalam ketaatan sebelum digantikan seekor domba. Bersama Ismail, Ibrahim meninggikan pondasi Ka'bah dan memanjatkan doa agar keturunannya tetap mendirikan shalat dan menjadi umat yang berserah diri.",
+    "lessons": [
+      "Tauhid menuntut keberanian moral, bahkan ketika harus berbeda dari keluarga dan penguasa.",
+      "Tawakal dan ketaatan sejati diuji pada hal yang paling kita cintai.",
+      "Doa dan pembangunan peradaban ibadah harus diwariskan lintas generasi."
+    ],
+    "quran_references": [
+      "QS. Al-Baqarah: 124-129",
+      "QS. Al-Anbiya: 51-71",
+      "QS. As-Saffat: 83-113"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 7,
+    "slug": "nabi-luth-as",
+    "title": "Nabi Luth AS",
+    "arabic": "لُوطٌ",
+    "era": "Sezaman dengan Nabi Ibrahim AS",
+    "location": "Sodom dan Gomora (sekitar Laut Mati)",
+    "summary": "Keponakan Nabi Ibrahim AS yang diutus memperingatkan penduduk Sodom dari kerusakan moral dan penyimpangan.",
+    "story": "Nabi Luth AS adalah keponakan Nabi Ibrahim AS yang ikut berhijrah ke wilayah Syam. Allah mengutusnya kepada penduduk kota Sodom dan sekitarnya yang telah melampaui batas dalam perilaku sosial dan seksual, yakni melakukan hubungan sesama jenis secara terang-terangan, merampas harta pendatang, serta mengabaikan nilai kemanusiaan. Nabi Luth menyeru mereka dengan tegas agar bertaubat dan kembali kepada fitrah serta pernikahan yang sah. Namun kaumnya justru mengejek, mengancam akan mengusir Luth dan keluarganya, dan menantang datangnya azab. Suatu malam, para malaikat yang menyamar sebagai tamu tampan datang ke rumah Nabi Luth. Ia merasa cemas karena mengetahui keburukan kaumnya, dan benar saja, penduduk kota berdatangan mendobrak pintu untuk mengganggu para tamu. Para malaikat kemudian menyingkap jati diri mereka, menenangkan Luth, dan memerintahkannya membawa keluarga keluar pada akhir malam kecuali istrinya yang berkhianat dan berpihak pada kaum yang zalim. Menjelang fajar, Allah membalikkan bumi kota tersebut, menjungkirbalikkannya, dan menghujaninya dengan batu tanah yang terbakar hingga musnah total.",
+    "lessons": [
+      "Kerusakan moral yang dinormalisasi secara kolektif mengundang kehancuran peradaban.",
+      "Pembelaan terhadap tamu dan kehormatan kemanusiaan merupakan bagian dari amanah kenabian.",
+      "Kedekatan nasab tidak menggantikan keimanan dan keberpihakan pada kebenaran."
+    ],
+    "quran_references": [
+      "QS. Hud: 77-83",
+      "QS. Al-Hijr: 57-77",
+      "QS. Asy-Syu'ara: 160-175"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 8,
+    "slug": "nabi-ismail-as",
+    "title": "Nabi Ismail AS",
+    "arabic": "إِسْمَاعِيلُ",
+    "era": "Setelah hijrah Nabi Ibrahim AS",
+    "location": "Makkah dan sekitarnya",
+    "summary": "Putra Nabi Ibrahim AS yang teladan dalam kesabaran, membantu membangun Ka'bah, dan menjadi leluhur bangsa Arab.",
+    "story": "Nabi Ismail AS lahir dari rahim Siti Hajar setelah penantian panjang Nabi Ibrahim AS. Sejak bayi, ia ditinggalkan bersama ibunya di lembah Makkah yang gersang tanpa air dan bahan makanan. Ketika perbekalan habis, Hajar berlari-lari antara bukit Shafa dan Marwah mencari pertolongan hingga akhirnya memancar mata air Zamzam di dekat kaki Ismail yang menangis. Air itulah yang menghidupkan lembah tersebut dan menarik kabilah Jurhum untuk menetap. Saat Ismail beranjak dewasa, Nabi Ibrahim datang membawa perintah mimpi untuk menyembelihnya. Tanpa ragu, Ismail menjawab agar ayahnya melaksanakan perintah Allah dan berjanji akan bersabar. Ketika pisau telah siap dijalankan, Allah menggantinya dengan sembelihan yang agung sebagai bukti diterimanya keikhlasan mereka. Setelah dewasa, Ismail mendampingi ayahnya membangun kembali pondasi Ka'bah, memohonkan keberkahan bagi Makkah, dan berdakwah kepada masyarakat sekitar dengan penuh kesabaran serta keteladanan dalam menunaikan shalat dan zakat.",
+    "lessons": [
+      "Ketaatan anak kepada orang tua yang sejalan dengan perintah Allah melahirkan keberkahan besar.",
+      "Kesabaran dalam menghadapi keterbatasan menjadi fondasi tumbuhnya komunitas yang kuat.",
+      "Kerja sama ayah dan anak dalam amal kebajikan meninggalkan warisan abadi."
+    ],
+    "quran_references": [
+      "QS. Maryam: 54-55",
+      "QS. As-Saffat: 100-111",
+      "QS. Al-Baqarah: 125-127"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 9,
+    "slug": "nabi-ishaq-as",
+    "title": "Nabi Ishaq AS",
+    "arabic": "إِسْحَاقُ",
+    "era": "Sezaman dengan akhir masa Nabi Ibrahim AS",
+    "location": "Palestina / Kanaan",
+    "summary": "Putra Nabi Ibrahim AS dari Sarah yang dikabarkan oleh malaikat dan meneruskan garis kenabian di negeri Syam.",
+    "story": "Kelahiran Nabi Ishaq AS merupakan kabar gembira dari Allah kepada Nabi Ibrahim AS dan istrinya, Sarah, yang keduanya sudah lanjut usia. Ketika para malaikat singgah dalam perjalanan menuju kaum Luth, Sarah sempat heran karena usianya yang tua, lalu para malaikat menegaskan bahwa rahmat dan kekuasaan Allah tidak terbatas oleh hukum biologis biasa. Allah juga mengabarkan bahwa dari Ishaq akan lahir Ya'qub sebagai kelanjutan garis kenabian. Nabi Ishaq tumbuh menjadi sosok yang saleh, berilmu, dan membawa petunjuk bagi penduduk di wilayah Kanaan dan sekitarnya. Ia menjaga warisan tauhid ayahnya, memperkuat ikatan kekeluargaan, serta menanamkan nilai kejujuran dan ketaatan kepada keturunannya. Dalam Al-Qur'an, Ishaq disebut bersama Ibrahim dan Ya'qub sebagai pemimpin yang memberi petunjuk dengan perintah Allah, berbuat kebajikan, mendirikan shalat, dan menunaikan zakat.",
+    "lessons": [
+      "Janji Allah pasti terlaksana meskipun secara lahiriah tampak mustahil menurut ukuran manusia.",
+      "Menjaga kesinambungan dakwah dan ibadah keluarga adalah bentuk syukur atas nikmat keturunan."
+    ],
+    "quran_references": [
+      "QS. Hud: 69-73",
+      "QS. Al-Anbiya: 72-73",
+      "QS. Shad: 45-47"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 10,
+    "slug": "nabi-yaqub-as",
+    "title": "Nabi Ya'qub AS",
+    "arabic": "يَعْقُوبُ",
+    "era": "Setelah Nabi Ishaq AS",
+    "location": "Kanaan (Palestina) hingga Mesir",
+    "summary": "Putra Nabi Ishaq AS yang juga bergelar Israil, dikenal dengan kesabaran panjang saat berpisah dari Yusuf.",
+    "story": "Nabi Ya'qub AS adalah putra Nabi Ishaq AS dan cucu Nabi Ibrahim AS yang memegang teguh amanah tauhid di negeri Kanaan. Ia memiliki dua belas putra yang menjadi cikal bakal dua belas suku Bani Israil. Di antara putra-putranya, Yusuf memiliki kedudukan istimewa karena kecerdasan dan akhlaknya, yang memicu kecemburuan saudara-saudaranya hingga mereka menyingkirkan Yusuf ke dalam sumur dan berbohong bahwa ia dimangsa serigala. Menghadapi musibah itu, Ya'qub memilih kesabaran yang indah (shabrun jamil), yakni kesabaran tanpa mengumbar keluhan kepada manusia, sambil menyerahkan urusannya kepada Allah. Bertahun-tahun kemudian, ketika kelaparan melanda Kanaan dan putra-putranya pergi ke Mesir mencari bahan makanan, ujian kembali datang dengan tertahannya Bunyamin. Ya'qub tetap berharap pada rahmat Allah dan berpesan agar mereka tidak berputus asa. Pada akhirnya, rahasia terungkap, keluarga bersatu kembali di Mesir, dan Ya'qub memanjatkan syukur atas nikmat pertemuan serta kemuliaan yang diberikan Allah.",
+    "lessons": [
+      "Kesabaran yang indah menjaga martabat iman dan mencegah keputusasaan di tengah duka panjang.",
+      "Kecemburuan di dalam keluarga dapat merusak persaudaraan jika tidak diobati dengan kejujuran dan takwa.",
+      "Harapan kepada pertolongan Allah harus tetap hidup selama napas masih ada."
+    ],
+    "quran_references": [
+      "QS. Yusuf: 11-18",
+      "QS. Yusuf: 83-101",
+      "QS. Al-Baqarah: 132-133"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 11,
+    "slug": "nabi-yusuf-as",
+    "title": "Nabi Yusuf AS",
+    "arabic": "يُوسُفُ",
+    "era": "Setelah Nabi Ya'qub AS",
+    "location": "Kanaan dan Mesir",
+    "summary": "Putra Nabi Ya'qub AS yang dianugerahi ilmu menafsirkan mimpi, menjaga kehormatan di penjara, lalu menjadi bendahara Mesir.",
+    "story": "Nabi Yusuf AS sejak kecil melihat mimpi tentang sebelas bintang, matahari, dan bulan yang bersujud kepadanya. Ayahnya, Nabi Ya'qub AS, menasihatinya agar tidak menceritakan mimpi itu kepada saudara-saudaranya karena khawatir memicu dengki. Benar saja, saudara-saudara Yusuf merasa tersisih dan membuangnya ke dalam sumur tua. Kafilah dagang menemukan Yusuf dan menjualnya sebagai budak di Mesir kepada pejabat tinggi Al-Aziz. Di rumah Al-Aziz, Yusuf tumbuh dengan akhlak mulia, namun mendapat fitnah dan godaan dari istri majikannya. Yusuf memilih penjara daripada melanggar kehormatan dan perintah Allah. Di balik jeruji, ia tetap berdakwah, menolong sesama tahanan, dan menafsirkan mimpi mereka dengan tepat. Ketika Raja Mesir bermimpi tentang tujuh sapi gemuk yang dimakan tujuh sapi kurus serta tangkai gandum hijau dan kering, tidak ada penasihat yang mampu menjelaskannya. Yusuf dipanggil, menafsirkan bahwa Mesir akan mengalami tujuh tahun masa subur diikuti tujuh tahun paceklik, lalu mengusulkan sistem penyimpanan pangan yang terukur. Kejujuran dan kecakapannya membuat sang raja membebaskannya dan mengangkatnya mengurus perbendaharaan negeri. Saat kelaparan tiba, saudara-saudaranya datang meminta bantuan tanpa mengenalinya. Setelah menguji mereka dan menyatukan kembali keluarganya, Yusuf memaafkan kesalahan masa lalu mereka dan memanjatkan syukur atas nikmat Allah.",
+    "lessons": [
+      "Menjaga kehormatan diri dan integritas lebih utama daripada jalan keluar yang tampak mudah.",
+      "Kepemimpinan dan manajemen krisis yang adil berakar pada kejujuran serta ilmu.",
+      "Memaafkan keluarga yang pernah menyakiti membuka jalan bagi rekonsiliasi sejati."
+    ],
+    "quran_references": [
+      "QS. Yusuf: 4-101"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 12,
+    "slug": "nabi-ayyub-as",
+    "title": "Nabi Ayyub AS",
+    "arabic": "أَيُّوبُ",
+    "era": "Setelah Nabi Yusuf AS / keturunan Nabi Ishaq AS",
+    "location": "Hauran / kawasan Syam",
+    "summary": "Nabi yang menjadi teladan tertinggi dalam kesabaran menghadapi kehilangan harta, keluarga, dan penyakit berat bertahun-tahun.",
+    "story": "Nabi Ayyub AS awalnya dikenal sebagai hamba Allah yang sangat kaya, memiliki keluarga besar, kesehatan prima, serta tanah pertanian dan ternak yang melimpah. Meski demikian, kekayaan itu tidak membuatnya sombong; ia selalu dermawan dan rajin beribadah. Allah kemudian mengujinya dengan cobaan yang sangat berat secara bertahap: seluruh harta benda dan ternaknya musnah, anak-anaknya meninggal dunia, hingga tubuhnya ditimpa penyakit kulit berat yang berlangsung selama bertahun-tahun. Orang-orang di sekitarnya menjauh karena penyakit tersebut, kecuali istrinya yang setia merawatnya dengan penuh pengorbanan. Di tengah penderitaan yang panjang, Ayyub tidak pernah berputus asa atau menyalahkan Allah. Ketika akhirnya ia merasa tidak nyaman karena penyakitnya mulai mengganggu kekhusyukan ibadahnya, ia berdoa dengan sangat santun: 'Ya Tuhanku, sesungguhnya aku telah ditimpa penyakit dan Engkau adalah Tuhan Yang Maha Penyayang di antara semua penyayang.' Allah langsung mengabulkan doanya, memerintahkannya menghentakkan kaki ke tanah hingga memancar mata air sejuk untuk mandi dan minum yang menyembuhkan seluruh penyakitnya. Allah juga memulihkan kesehatannya dan mengembalikan keluarga serta harta benda Ayyub berlipat ganda sebagai balasan atas kesabaran dan keteguhan imannya.",
+    "lessons": [
+      "Kesabaran sejati tetap menjaga prasangka baik dan kesantunan doa kepada Allah di titik terendah kehidupan.",
+      "Kekayaan maupun penderitaan sama-sama merupakan ujian yang tidak mengubah hakikat keimanan.",
+      "Kesetiaan dan dukungan pasangan merupakan kekuatan besar dalam menghadapi krisis hidup."
+    ],
+    "quran_references": [
+      "QS. Al-Anbiya: 83-84",
+      "QS. Shad: 41-44"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 13,
+    "slug": "nabi-syuaib-as",
+    "title": "Nabi Syu'aib AS",
+    "arabic": "شُعَيْبٌ",
+    "era": "Setelah masa Nabi Luth AS",
+    "location": "Madyan dan Aikah (barat laut Jazirah Arab)",
+    "summary": "Nabi yang dikenal fasih berdakwah dan memperingatkan kaum Madyan dari kecurangan timbangan serta kezaliman ekonomi.",
+    "story": "Nabi Syu'aib AS diutus oleh Allah kepada penduduk Madyan dan Aikah yang hidup dalam perdagangan lintas jalur. Selain menyembah berhala, masyarakat tersebut dikenal merusak tatanan ekonomi dengan mengurangi takaran dan timbangan, menipu pembeli, serta menghalangi orang-orang dari jalan kebenaran. Nabi Syu'aib menyeru mereka dengan penuh kefasihan agar menyembah Allah semata, menyempurnakan takaran secara adil, dan tidak membuat kerusakan di muka bumi. Sebagian kaumnya meremehkan dan mengancam akan mengusir Syu'aib beserta para pengikutnya karena menganggap dakwah itu mengganggu kepentingan dagang mereka. Mereka bahkan menantang agar Allah menjatuhkan gumpalan dari langit jika Syu'aib benar. Setelah seluruh peringatan diabaikan, Allah menurunkan azab berupa gempa bumi yang dahsyat, suara menggelegar, serta naungan awan panas yang membinasakan kaum yang zalim, sementara Nabi Syu'aib dan orang-orang beriman diselamatkan.",
+    "lessons": [
+      "Kejujuran dalam transaksi dan timbangan adalah bagian tak terpisahkan dari keimanan.",
+      "Keuntungan ekonomi yang dibangun di atas kecurangan tidak membawa keberkahan jangka panjang.",
+      "Retorika dan ketegasan dakwah harus selaras dengan konsistensi akhlak."
+    ],
+    "quran_references": [
+      "QS. Hud: 84-95",
+      "QS. Al-A'raf: 85-93",
+      "QS. Asy-Syu'ara: 176-191"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 14,
+    "slug": "nabi-musa-as",
+    "title": "Nabi Musa AS",
+    "arabic": "مُوسَىٰ",
+    "era": "Masa kekuasaan Fir'aun di Mesir",
+    "location": "Mesir, Madyan, dan Semenanjung Sinai",
+    "summary": "Rasul Ulul Azmi yang membebaskan Bani Israil dari perbudakan Fir'aun, menerima Taurat, dan berdialog langsung dengan Allah.",
+    "story": "Nabi Musa AS lahir ketika Fir'aun menindas Bani Israil secara kejam dan memerintahkan pembunuhan bayi laki-laki. Atas wahyu dan ilham dari Allah, ibu Musa menghanyutkan bayinya di sungai dalam peti, lalu arus membawanya ke istana Fir'aun dan dipungut oleh istri Fir'aun, Asiyah. Secara menakjubkan, Musa menyusu kembali kepada ibunya sendiri. Setelah dewasa, Musa secara tidak sengaja membunuh seorang penduduk Mesir saat membela kaumnya, lalu hijrah ke Madyan. Di sana ia menolong dua gadis sumur, menikah dengan putri Nabi Syu'aib, dan bekerja selama bertahun-tahun. Dalam perjalanan pulang ke Mesir di lereng Thur Sinai, Allah memanggilnya dan menganugerahkan mukjizat tongkat serta tangan yang bercahaya. Bersama kakaknya, Harun, Musa menghadapi Fir'aun untuk menuntut pembebasan Bani Israil. Berbagai tanda kekuasaan Allah muncul, termasuk kemenangan atas para penyihir istana dan tulah-tulah peringatan. Ketika Fir'aun mengejar mereka hingga tepi Laut Merah, Allah membelah lautan untuk menyelamatkan Bani Israil dan menenggelamkan Fir'aun. Setelah itu, Musa menerima lembaran Taurat di Sinai, namun tetap menghadapi ujian berat ketika sebagian kaumnya menyembah patung anak sapi emas dan membangkang memasuki Tanah Suci.",
+    "lessons": [
+      "Rencana perlindungan Allah melampaui perhitungan tirani dan kekuasaan duniawi.",
+      "Kepemimpinan pembebasan menuntut keberanian, doa, serta dukungan tim yang saling menguatkan.",
+      "Kebebasan dari penindasan harus diiringi kedisiplinan tauhid agar tidak jatuh pada berhala baru."
+    ],
+    "quran_references": [
+      "QS. Al-Qasas: 3-43",
+      "QS. Taha: 9-98",
+      "QS. Al-Baqarah: 51-71"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 15,
+    "slug": "nabi-harun-as",
+    "title": "Nabi Harun AS",
+    "arabic": "هَارُونُ",
+    "era": "Sezaman dengan Nabi Musa AS",
+    "location": "Mesir dan Gurun Sinai",
+    "summary": "Kakak Nabi Musa AS yang fasih berbicara, menjadi pendamping dakwah di hadapan Fir'aun, dan menjaga amanah kaum saat Musa bermunajat.",
+    "story": "Nabi Harun AS adalah kakak kandung Nabi Musa AS yang diangkat Allah menjadi nabi dan pendamping dakwah atas permohonan Musa. Karena Musa merasa lisannya kurang lancar dalam menyampaikan argumen di hadapan penguasa, Allah meneguhkan keduanya dan menjadikan Harun sebagai penopang ucapan serta strategi. Harun hadir bersama Musa di istana Fir'aun, menyeru tauhid dengan penuh kehati-hatian dan ketegasan. Ketika Musa bermunajat ke Bukit Thur selama beberapa waktu, Harun diamanahi memimpin Bani Israil. Di tengah ketiadaan Musa, Samiri menyesatkan sebagian kaum dengan membuat patung anak sapi emas. Harun telah menasihati dan memperingatkan mereka agar tidak memecah belah umat, namun kaumnya bersikeras menunggu kepulangan Musa. Saat Musa kembali dalam amarah dan sempat menarik janggut serta kepala Harun, Harun menjelaskan bahwa ia menjaga persatuan agar tidak dituduh memecah belah Bani Israil. Penjelasan itu menenangkan Musa, dan keduanya kembali berdoa memohon ampunan kepada Allah.",
+    "lessons": [
+      "Kolaborasi yang saling melengkapi memperkuat kualitas penyampaian kebenaran.",
+      "Menjaga keutuhan umat dari perpecahan berdarah adalah pertimbangan penting dalam kepemimpinan.",
+      "Klarifikasi yang jujur dan tenang meredakan kesalahpahaman di antara sesama pejuang."
+    ],
+    "quran_references": [
+      "QS. Taha: 29-36",
+      "QS. Taha: 90-94",
+      "QS. Al-A'raf: 142-151"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 16,
+    "slug": "nabi-dzulkifli-as",
+    "title": "Nabi Dzulkifli AS",
+    "arabic": "ذُو الْكِفْلِ",
+    "era": "Masa Bani Israil / setelah Nabi Yusuf atau Musa",
+    "location": "Syam / kawasan Bani Israil (menurut riwayat)",
+    "summary": "Nabi yang dimuliakan dalam Al-Qur'an karena keteguhan memegang janji, keadilan dalam memutus perkara, dan kesabaran.",
+    "story": "Nama Dzulkifli dalam tradisi Islam sering dikaitkan dengan amanah atau tanggungan yang dipikul secara penuh. Dalam Al-Qur'an, Allah menyebutnya bersama Ismail dan Ilyasa sebagai golongan orang-orang terbaik dan pilihan. Menurut riwayat para mufassir, ia dikenal sebagai pemimpin atau hakim yang berkomitmen menjalankan hukum secara adil, tidak mudah marah saat mengadili sengketa, serta menepati setiap janji yang telah diikatnya. Di tengah tantangan sosial dan ujian kepemimpinan, ia tetap konsisten beribadah, berpuasa, dan menjaga kesabaran sehingga menjadi rujukan moral bagi masyarakatnya.",
+    "lessons": [
+      "Menepati janji dan memikul tanggung jawab publik menuntut pengendalian emosi.",
+      "Keadilan dalam memutuskan perkara memuliakan kedudukan seorang pemimpin di sisi Allah."
+    ],
+    "quran_references": [
+      "QS. Al-Anbiya: 85-86",
+      "QS. Shad: 48"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 17,
+    "slug": "nabi-dawud-as",
+    "title": "Nabi Dawud AS",
+    "arabic": "دَاوُودُ",
+    "era": "Masa kerajaan Bani Israil",
+    "location": "Palestina / Yerusalem",
+    "summary": "Nabi sekaligus raja yang adil, mengalahkan Jalut, menerima kitab Zabur, dan mampu melunakkan besi dengan izin Allah.",
+    "story": "Nabi Dawud AS muncul sebagai prajurit muda Bani Israil ketika pasukan mereka berhadapan dengan pasukan Jalut yang kuat dan bersenjata lengkap. Atas izin Allah, Dawud berhasil mengalahkan Jalut sehingga mengubah arah peperangan. Allah kemudian menganugerahkan kepadanya kekuasaan, hikmah, serta kitab Zabur. Keistimewaan Dawud juga terlihat pada suaranya yang merdu ketika bertasbih; gunung-gunung dan burung-burung seakan ikut menyelaraskan dzikir bersamanya. Dalam aspek teknologi dan kemandirian, Allah melunakkan besi untuknya sehingga ia dapat membuat baju zirah yang kuat dan presisi tanpa mengandalkan harta rampasan atau kas negara. Sebagai raja, Dawud dikenal sangat disiplin dalam ibadah—termasuk puasa berselang-seling—serta berhati-hati dalam memutus perkara agar tidak terjatuh pada kezaliman atau tekanan emosi.",
+    "lessons": [
+      "Kekuasaan politik dan militer harus diimbangi dengan dzikir, keadilan, serta mawas diri.",
+      "Kemandirian ekonomi dan keahlian produksi menjaga integritas seorang pemimpin.",
+      "Keberanian menghadapi ancaman besar lahir dari sandaran penuh kepada Allah."
+    ],
+    "quran_references": [
+      "QS. Al-Baqarah: 251",
+      "QS. Saba: 10-11",
+      "QS. Shad: 17-26"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 18,
+    "slug": "nabi-sulaiman-as",
+    "title": "Nabi Sulaiman AS",
+    "arabic": "سُلَيْمَانُ",
+    "era": "Setelah Nabi Dawud AS",
+    "location": "Yerusalem dan wilayah Syam",
+    "summary": "Putra Nabi Dawud AS yang dianugerahi kerajaan luas, pemahaman bahasa hewan, penundukan angin dan jin, serta keteladanan syukur.",
+    "story": "Nabi Sulaiman AS mewarisi ilmu dan kenabian ayahnya, Dawud AS, lalu memohon kepada Allah kerajaan yang tidak tertandingi setelahnya. Permohonannya dikabulkan: angin tunduk melayani perjalanan pasukannya, jin bekerja membangun benteng, bangunan, dan bejana-bejana besar, serta ia memahami bahasa burung dan semut. Ketika pasukannya melintasi lembah semut, seekor semut memperingatkan koloninya agar masuk ke sarang supaya tidak terinjak; Sulaiman tersenyum, bersyukur, dan berdoa agar selalu diberi taufiq untuk beramal saleh. Dalam diplomasi dan dakwah, burung Hudhud membawa kabar tentang Ratu Balqis dan kerajaan Saba yang menyembah matahari. Sulaiman mengirimkan surat dakwah yang mengajak mereka berserah diri kepada Allah. Setelah singgasana Balqis dipindahkan dengan cepat atas izin Allah dan Ratu Balqis menyaksikan kebesaran hikmah tersebut, ia menyatakan keislamannya bersama Sulaiman. Sepanjang kejayaannya, Sulaiman menegaskan bahwa seluruh kemewahan itu adalah ujian dan anugerah dari Tuhannya.",
+    "lessons": [
+      "Kekayaan dan kekuasaan tertinggi tetap berada di bawah kendali syukur serta kesadaran akan Allah.",
+      "Kepemimpinan yang bijak menghormati makhluk kecil sekaligus membuka ruang dialog lintas negeri.",
+      "Kecanggihan sarana dan kekuatan pasukan tidak boleh menumbuhkan kesombongan."
+    ],
+    "quran_references": [
+      "QS. An-Naml: 15-44",
+      "QS. Saba: 12-14",
+      "QS. Shad: 30-40"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 19,
+    "slug": "nabi-ilyas-as",
+    "title": "Nabi Ilyas AS",
+    "arabic": "إِلْيَاسُ",
+    "era": "Masa perpecahan Bani Israil di utara",
+    "location": "Samaria / wilayah Syam utara",
+    "summary": "Nabi yang tegas menyeru kaumnya meninggalkan penyembahan berhala Ba'l dan kembali bertakwa kepada Allah.",
+    "story": "Nabi Ilyas AS diutus kepada komunitas Bani Israil yang menyimpang dengan menyembah berhala bernama Ba'l, padahal Allah-lah Pencipta mereka dan para pendahulunya. Ilyas menegur mereka dengan keras atas sikap melupakan Tuhan yang menciptakan mereka dan menuntut pertanggungjawaban moral atas kerusakan yang mereka pelihara. Sebagian besar kaumnya mendustakan, mengejek, dan menolak peringatan tersebut sehingga mereka diancam akan termasuk golongan yang disiksa. Di tengah penolakan itu, Allah memelihara nama baik dan keteladanan Ilyas sebagai bagian dari salam kesejahteraan bagi para nabi yang setia pada tauhid.",
+    "lessons": [
+      "Menegur penyimpangan akidah memerlukan keberanian meskipun mayoritas lingkungan menolaknya.",
+      "Kejujuran dalam menyampaikan peringatan tetap bernilai di sisi Allah terlepas dari respons audiens."
+    ],
+    "quran_references": [
+      "QS. As-Saffat: 123-132",
+      "QS. Al-An'am: 85"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 20,
+    "slug": "nabi-ilyasa-as",
+    "title": "Nabi Ilyasa AS",
+    "arabic": "الْيَسَعُ",
+    "era": "Setelah Nabi Ilyas AS",
+    "location": "Syam / kawasan Bani Israil",
+    "summary": "Penerus dakwah Nabi Ilyas AS yang disebut dalam Al-Qur'an sebagai salah satu hamba pilihan yang diberi keutamaan di atas semesta.",
+    "story": "Nabi Ilyasa AS melanjutkan garis peringatan dan pembinaan tauhid di tengah Bani Israil setelah masa Nabi Ilyas AS. Dalam Al-Qur'an, namanya disebut berdampingan dengan para nabi yang mendapatkan keutamaan dan kedudukan mulia di hadapan Allah. Ia menjaga kesinambungan ajaran syariat, mengajak masyarakat menjauhi kemusyrikan, serta meneguhkan orang-orang beriman agar tidak goyah menghadapi tekanan sosial dan pergantian rezim.",
+    "lessons": [
+      "Estafet dakwah lebih penting daripada popularitas individu.",
+      "Konsistensi menjaga ajaran para pendahulu memperkuat ketahanan umat."
+    ],
+    "quran_references": [
+      "QS. Al-An'am: 86",
+      "QS. Shad: 48"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 21,
+    "slug": "nabi-yunus-as",
+    "title": "Nabi Yunus AS",
+    "arabic": "يُونُسُ",
+    "era": "Masa kerajaan Asyur kuno",
+    "location": "Ninawa (dekat Mosul, Irak) dan lautan",
+    "summary": "Nabi yang sempat meninggalkan kaumnya sebelum waktunya, ditelan ikan besar, lalu bertaubat hingga kaumnya beriman seluruhnya.",
+    "story": "Nabi Yunus AS diutus kepada penduduk Ninawa yang keras kepala dan menolak seruannya. Merasa dakwahnya menemui jalan buntu, Yunus pergi meninggalkan kaumnya dalam keadaan marah dan kecewa tanpa menunggu izin lebih lanjut dari Allah. Dalam pelayaran dengan kapal yang sarat muatan, badai besar memaksa penumpang mengundi siapa yang harus dilempar ke laut untuk mengurangi beban; nama Yunus keluar berkali-kali. Ia pun menceburkan diri dan atas izin Allah ditelan oleh ikan besar tanpa terluka parah. Di dalam kegelapan perut ikan dan lautan, Yunus menyadari kekeliruannya lalu bertasbih dan berdoa dengan kalimat tauhid serta pengakuan zalimnya sendiri. Allah mengabulkan doanya, mengeluarkannya ke daratan yang tandus dalam kondisi lemah, lalu menumbuhkan pohon labu sebagai naungan. Sementara itu, penduduk Ninawa yang melihat tanda-tanda peringatan segera bertaubat massal sehingga azab diangkat dari mereka, dan Yunus diutus kembali membimbing mereka hingga berjumlah lebih dari seratus ribu jiwa.",
+    "lessons": [
+      "Emosi dan keputusasaan dalam berdakwah tidak boleh mendahului ketetapan Allah.",
+      "Tasbih dan pengakuan salah yang tulus membuka jalan keluar dari krisis paling gelap sekalipun.",
+      "Taubat kolektif yang sungguh-sungguh dapat mengubah ketetapan azab menjadi rahmat."
+    ],
+    "quran_references": [
+      "QS. As-Saffat: 139-148",
+      "QS. Al-Anbiya: 87-88",
+      "QS. Yunus: 98"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 22,
+    "slug": "nabi-zakariya-as",
+    "title": "Nabi Zakariya AS",
+    "arabic": "زَكَرِيَّا",
+    "era": "Akhir masa Bani Israil / menjelang kelahiran Isa AS",
+    "location": "Yerusalem (Baitul Maqdis)",
+    "summary": "Penjaga dan pengasuh Maryam di mihrab yang tetap berdoa memohon keturunan saleh di usia lanjut dan dikaruniai Yahya AS.",
+    "story": "Nabi Zakariya AS adalah nabi sekaligus penjaga Baitul Maqdis yang mengasuh Maryam binti Imran. Setiap kali memasuki mihrab tempat Maryam beribadah, Zakariya mendapati rezeki berupa buah-buahan yang tidak sesuai musimnya. Ketika ditanya dari mana asal rezeki itu, Maryam menjawab bahwa semuanya datang dari sisi Allah. Menyaksikan kemuliaan tersebut, hati Zakariya tergerak untuk memanjatkan doa secara lirih kepada Allah memohon keturunan yang baik dan saleh sebagai penerus dakwah serta penjaga keluarga, padahal istrinya mandul dan usianya sudah sangat lanjut. Allah mengabulkan doanya dengan kabar gembira kelahiran Yahya AS. Sebagai tanda kekuasaan-Nya, Zakariya diberi ketetapan tidak dapat berbicara kepada manusia selama tiga hari tiga malam kecuali dengan isyarat, sementara lisannya tetap bertasbih memuji Allah pada waktu pagi dan petang.",
+    "lessons": [
+      "Doa tidak pernah dibatasi oleh usia lanjut maupun kondisi fisik yang tampak mustahil.",
+      "Keberkahan lingkungan yang saleh dapat menumbuhkan pengharapan baru untuk beramal dan berdoa.",
+      "Kekhawatiran akan keberlanjutan kebaikan di keluarga selayaknya diwujudkan dalam munajat yang tulus."
+    ],
+    "quran_references": [
+      "QS. Ali 'Imran: 37-41",
+      "QS. Maryam: 2-11"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 23,
+    "slug": "nabi-yahya-as",
+    "title": "Nabi Yahya AS",
+    "arabic": "يَحْيَىٰ",
+    "era": "Menjelang masa kenabian Isa AS",
+    "location": "Yerusalem dan kawasan Syam",
+    "summary": "Putra Nabi Zakariya AS yang dianugerahi hikmah sejak muda, berbakti kepada orang tua, tegas pada kebenaran, dan berakhlak luhur.",
+    "story": "Nabi Yahya AS lahir sebagai jawaban atas doa panjang Nabi Zakariya AS. Sejak usia belia, Allah telah menganugerahkan kepadanya kitab, hikmah, kelembutan hati, serta kesucian jiwa. Yahya tumbuh sebagai sosok yang sangat berbakti kepada kedua orang tuanya, tidak sombong, dan gemar menebar kasih sayang. Dalam dakwahnya, ia menyeru Bani Israil untuk bertaubat, memegang teguh hukum Allah, serta menolak segala bentuk kemunafikan dan penyimpangan moral, termasuk ketika berhadapan dengan tekanan penguasa setempat yang ingin melanggar batas syariat.",
+    "lessons": [
+      "Hikmah dan kematangan akhlak dapat tumbuh sejak muda apabila dibina dalam ketakwaan.",
+      "Berbakti kepada orang tua berjalan seiring dengan keteguhan membela kebenaran di ruang publik."
+    ],
+    "quran_references": [
+      "QS. Maryam: 12-15",
+      "QS. Ali 'Imran: 39"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 24,
+    "slug": "nabi-isa-as",
+    "title": "Nabi Isa AS",
+    "arabic": "عِيسَىٰ",
+    "era": "Akhir masa Bani Israil",
+    "location": "Palestina / Galilea dan Yerusalem",
+    "summary": "Rasul Ulul Azmi yang lahir tanpa ayah dari Maryam, berbicara sejak bayi, membawa Injil, dan diangkat Allah ke langit.",
+    "story": "Nabi Isa AS lahir secara luar biasa tanpa ayah melalui kalimat dan ruh dari Allah kepada Maryam yang suci. Menghadapi gunjingan masyarakat, bayi Isa berbicara di buaian untuk menegaskan bahwa dirinya adalah hamba Allah yang diberi kitab dan kenabian. Ketika dewasa, ia diutus kepada Bani Israil dengan membawa kitab Injil untuk membenarkan ajaran Taurat sebelumnya serta meluruskan penyimpangan hukum dan sikap materialistis. Atas izin Allah, Isa melakukan berbagai mukjizat seperti menyembuhkan orang buta sejak lahir, menyembuhkan penderita kusta, dan menghidupkan orang mati. Sebagian kaumnya beriman dan menjadi Hawariyyun (penolong setia), sementara kelompok lain memusuhi dan berupaya membunuhnya. Namun Allah menggagalkan makar tersebut dan mengangkat Isa ke sisi-Nya, seraya menegaskan bahwa ia bukan tuhan melainkan utusan Allah.",
+    "lessons": [
+      "Keajaiban kelahiran dan mukjizat menunjukkan kekuasaan mutlak Allah, bukan alasan untuk menuhankan makhluk.",
+      "Keteguhan menegakkan kebenaran sering menguji kesetiaan pengikut terdekat.",
+      "Pertolongan Allah selalu mendahului rencana permusuhan terhadap para rasul-Nya."
+    ],
+    "quran_references": [
+      "QS. Ali 'Imran: 45-59",
+      "QS. Maryam: 16-36",
+      "QS. Al-Ma'idah: 110-118"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  },
+  {
+    "id": 25,
+    "slug": "nabi-muhammad-saw",
+    "title": "Nabi Muhammad SAW",
+    "arabic": "مُحَمَّدٌ",
+    "era": "Abad ke-6 hingga ke-7 Masehi",
+    "location": "Makkah dan Madinah (Jazirah Arab)",
+    "summary": "Penutup para nabi dan Rasul Ulul Azmi yang membawa Al-Qur'an sebagai rahmat bagi semesta alam serta membangun masyarakat berkeadaban.",
+    "story": "Nabi Muhammad SAW lahir di Makkah dalam keadaan yatim dan dibesarkan dengan penuh kasih sayang oleh kakeknya, Abdul Muthalib, lalu pamannya, Abu Thalib. Sejak muda beliau dikenal sebagai Al-Amin (terpercaya) karena kejujuran, amanah, dan kebijaksanaannya dalam menyelesaikan sengketa kabilah. Pada usia empat puluh tahun, wahyu pertama turun di Gua Hira melalui Malaikat Jibril, menandai dimulainya kenabian. Selama tiga belas tahun di Makkah, beliau berdakwah menegakkan tauhid dan membela kaum tertindas di tengah pemboikotan, penyiksaan, serta kehilangan orang-orang terdekat seperti Khadijah dan Abu Thalib. Setelah peristiwa Isra Mi'raj, beliau berhijrah ke Madinah dan menyatukan berbagai kelompok melalui Piagam Madinah, membangun masjid, menata ekonomi, serta menjaga pertahanan umat dalam Perang Badar, Uhud, dan Khandaq. Puncak perjuangan di Jazirah Arab ditandai dengan Fathu Makkah yang diwarnai pengampunan luas kepada mantan penentang. Menjelang wafat, beliau menyampaikan Khutbah Wada yang menegaskan kesetaraan manusia, hak asasi, dan kewajiban berpegang pada Al-Qur'an serta Sunnah.",
+    "lessons": [
+      "Integritas pribadi sebelum kenabian menjadi fondasi kepercayaan sosial dalam dakwah.",
+      "Ketegasan prinsip tauhid dapat berpadu dengan pengampunan dan diplomasi yang beradab.",
+      "Membangun masyarakat yang adil menuntut keseimbangan antara ibadah, tata kelola, dan solidaritas."
+    ],
+    "quran_references": [
+      "QS. Al-Ahzab: 40",
+      "QS. Al-Anbiya: 107",
+      "QS. Al-Fath: 29"
+    ],
+    "source": "Ringkasan naratif berdasarkan Al-Qur'an dan literatur sejarah Islam klasik."
+  }
+]
