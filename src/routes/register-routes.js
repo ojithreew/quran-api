@@ -5,7 +5,7 @@ import juzRouter from "./juz.routes.js";
 import searchRouter from "./search.routes.js";
 import surahsRouter from "./surahs.routes.js";
 import doaRouter from "./doa.js";
-import asmaulhusnaRouter from "asmaul-husna.js";
+import asmaulhusnaRouter from "./asmaul-husna.js";
 
 export function registerRoutes(app) {
   app.use("/", homeRouter);
