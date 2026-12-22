@@ -1,0 +1,212 @@
+{
+  "number": 93,
+  "name": "Ad-Dhuhaa",
+  "name_arabic": "سُورَةُ الضُّحَىٰ",
+  "meaning": "The Morning Hours",
+  "revelation": "Makkiyah",
+  "total_verses": 11,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 596,
+  "page_end": 596,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6080,
+      "juz": 30,
+      "page": 596,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلضُّحَىٰ",
+      "transliteration": "Wad duhaa",
+      "translation": {
+        "id": "Demi waktu matahari sepenggalahan naik,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6080.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6081,
+      "juz": 30,
+      "page": 596,
+      "arabic": "وَٱلَّيْلِ إِذَا سَجَىٰ",
+      "transliteration": "Wal laili iza sajaa",
+      "translation": {
+        "id": "dan demi malam apabila telah sunyi (gelap),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6081.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6082,
+      "juz": 30,
+      "page": 596,
+      "arabic": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "transliteration": "Ma wad da'aka rabbuka wa ma qalaa",
+      "translation": {
+        "id": "Tuhanmu tiada meninggalkan kamu dan tiada (pula) benci kepadamu."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6082.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6083,
+      "juz": 30,
+      "page": 596,
+      "arabic": "وَلَلْءَاخِرَةُ خَيْرٌۭ لَّكَ مِنَ ٱلْأُولَىٰ",
+      "transliteration": "Walal-aakhiratu khairul laka minal-oola",
+      "translation": {
+        "id": "Dan sesungguhnya hari kemudian itu lebih baik bagimu daripada yang sekarang (permulaan)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6083.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 6084,
+      "juz": 30,
+      "page": 596,
+      "arabic": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+      "transliteration": "Wa la sawfa y'uteeka rabbuka fatarda",
+      "translation": {
+        "id": "Dan kelak Tuhanmu pasti memberikan karunia-Nya kepadamu, lalu (hati) kamu menjadi puas."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6084.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 6085,
+      "juz": 30,
+      "page": 596,
+      "arabic": "أَلَمْ يَجِدْكَ يَتِيمًۭا فَـَٔاوَىٰ",
+      "transliteration": "Alam ya jidka yateeman fa aawaa",
+      "translation": {
+        "id": "Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungimu?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6085.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 6086,
+      "juz": 30,
+      "page": 596,
+      "arabic": "وَوَجَدَكَ ضَآلًّۭا فَهَدَىٰ",
+      "transliteration": "Wa wa jadaka daal lan fahada",
+      "translation": {
+        "id": "Dan Dia mendapatimu sebagai seorang yang bingung, lalu Dia memberikan petunjuk."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6086.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 6087,
+      "juz": 30,
+      "page": 596,
+      "arabic": "وَوَجَدَكَ عَآئِلًۭا فَأَغْنَىٰ",
+      "transliteration": "Wa wa jadaka 'aa-ilan fa aghnaa",
+      "translation": {
+        "id": "Dan Dia mendapatimu sebagai seorang yang kekurangan, lalu Dia memberikan kecukupan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6087.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 6088,
+      "juz": 30,
+      "page": 596,
+      "arabic": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+      "transliteration": "Fa am mal yateema fala taqhar",
+      "translation": {
+        "id": "Sebab itu, terhadap anak yatim janganlah kamu berlaku sewenang-wenang."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6088.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 10,
+      "global_number": 6089,
+      "juz": 30,
+      "page": 596,
+      "arabic": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ",
+      "transliteration": "Wa am mas saa-ila fala tanhar",
+      "translation": {
+        "id": "Dan terhadap orang yang minta-minta, janganlah kamu menghardiknya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6089.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 11,
+      "global_number": 6090,
+      "juz": 30,
+      "page": 596,
+      "arabic": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ",
+      "transliteration": "Wa amma bi ni'mati rabbika fahad dith",
+      "translation": {
+        "id": "Dan terhadap nikmat Tuhanmu, maka hendaklah kamu siarkan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6090.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

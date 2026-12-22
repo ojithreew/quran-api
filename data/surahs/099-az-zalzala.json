@@ -1,0 +1,158 @@
+{
+  "number": 99,
+  "name": "Az-Zalzala",
+  "name_arabic": "سُورَةُ الزَّلۡزَلَةِ",
+  "meaning": "The Earthquake",
+  "revelation": "Madaniyah",
+  "total_verses": 8,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 599,
+  "page_end": 599,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6139,
+      "juz": 30,
+      "page": 599,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا",
+      "transliteration": "Izaa zul zilatil ardu zil zaalaha",
+      "translation": {
+        "id": "Apabila bumi digoncangkan dengan goncangan (yang dahsyat),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6139.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6140,
+      "juz": 30,
+      "page": 599,
+      "arabic": "وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا",
+      "transliteration": "Wa akh rajatil ardu athqaalaha",
+      "translation": {
+        "id": "dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6140.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6141,
+      "juz": 30,
+      "page": 599,
+      "arabic": "وَقَالَ ٱلْإِنسَٰنُ مَا لَهَا",
+      "transliteration": "Wa qaalal insaanu ma laha",
+      "translation": {
+        "id": "dan manusia bertanya: \"Mengapa bumi (menjadi begini)?\","
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6141.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6142,
+      "juz": 30,
+      "page": 599,
+      "arabic": "يَوْمَئِذٍۢ تُحَدِّثُ أَخْبَارَهَا",
+      "transliteration": "Yawmaa izin tuhad dithu akhbaaraha",
+      "translation": {
+        "id": "pada hari itu bumi menceritakan beritanya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6142.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 6143,
+      "juz": 30,
+      "page": 599,
+      "arabic": "بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا",
+      "transliteration": "Bi-anna rabbaka awhaa laha",
+      "translation": {
+        "id": "karena sesungguhnya Tuhanmu telah memerintahkan (yang sedemikian itu) kepadanya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6143.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 6144,
+      "juz": 30,
+      "page": 599,
+      "arabic": "يَوْمَئِذٍۢ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًۭا لِّيُرَوْا۟ أَعْمَٰلَهُمْ",
+      "transliteration": "Yawma iziy yas durun naasu ash tatal liyuraw a'maalahum",
+      "translation": {
+        "id": "Pada hari itu manusia ke luar dari kuburnya dalam keadaan bermacam-macam, supaya diperlihatkan kepada mereka (balasan) pekerjaan mereka,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6144.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 6145,
+      "juz": 30,
+      "page": 599,
+      "arabic": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًۭا يَرَهُۥ",
+      "transliteration": "Famaiy ya'mal mithqala zarratin khai raiy-yarah",
+      "translation": {
+        "id": "Barangsiapa yang mengerjakan kebaikan seberat dzarrahpun, niscaya dia akan melihat (balasan)nya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6145.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 6146,
+      "juz": 30,
+      "page": 599,
+      "arabic": "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍۢ شَرًّۭا يَرَهُۥ",
+      "transliteration": "Wa maiy-y'amal mithqala zarratin sharraiy-yarah",
+      "translation": {
+        "id": "Dan barangsiapa yang mengerjakan kejahatan sebesar dzarrahpun, niscaya dia akan melihat (balasan)nya pula."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6146.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

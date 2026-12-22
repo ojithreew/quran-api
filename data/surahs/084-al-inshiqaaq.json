@@ -1,0 +1,464 @@
+{
+  "number": 84,
+  "name": "Al-Inshiqaaq",
+  "name_arabic": "سُورَةُ الانشِقَاقِ",
+  "meaning": "The Splitting Open",
+  "revelation": "Makkiyah",
+  "total_verses": 25,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 589,
+  "page_end": 589,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 5885,
+      "juz": 30,
+      "page": 589,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ",
+      "transliteration": "Izas samaaa'un shaqqat",
+      "translation": {
+        "id": "Apabila langit terbelah,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5885.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 5886,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ",
+      "transliteration": "Wa azinat li Rabbihaa wa huqqat",
+      "translation": {
+        "id": "dan patuh kepada Tuhannya, dan sudah semestinya langit itu patuh,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5886.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 5887,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَإِذَا ٱلْأَرْضُ مُدَّتْ",
+      "transliteration": "Wa izal ardu muddat",
+      "translation": {
+        "id": "dan apabila bumi diratakan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5887.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 5888,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَأَلْقَتْ مَا فِيهَا وَتَخَلَّتْ",
+      "transliteration": "Wa alqat maa feehaa wa takhallat",
+      "translation": {
+        "id": "dan dilemparkan apa yang ada di dalamnya dan menjadi kosong,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5888.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 5889,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ",
+      "transliteration": "Wa azinat li Rabbihaa wa huqqat",
+      "translation": {
+        "id": "dan patuh kepada Tuhannya, dan sudah semestinya bumi itu patuh, (pada waktu itu manusia akan mengetahui akibat perbuatannya)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5889.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 5890,
+      "juz": 30,
+      "page": 589,
+      "arabic": "يَٰٓأَيُّهَا ٱلْإِنسَٰنُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًۭا فَمُلَٰقِيهِ",
+      "transliteration": "Yaaa ayyuhal insaanu innaka kaadihun ilaa Rabbika kad han famulaaqeeh",
+      "translation": {
+        "id": "Hai manusia, sesungguhnya kamu telah bekerja dengan sungguh-sungguh menuju Tuhanmu, maka pasti kamu akan menemui-Nya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5890.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 5891,
+      "juz": 30,
+      "page": 589,
+      "arabic": "فَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ بِيَمِينِهِۦ",
+      "transliteration": "Fa ammaa man ootiya kitaabahoo biyameenih",
+      "translation": {
+        "id": "Adapun orang yang diberikan kitabnya dari sebelah kanannya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5891.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 5892,
+      "juz": 30,
+      "page": 589,
+      "arabic": "فَسَوْفَ يُحَاسَبُ حِسَابًۭا يَسِيرًۭا",
+      "transliteration": "Fasawfa yuhaasabu hi saabai yaseeraa",
+      "translation": {
+        "id": "maka dia akan diperiksa dengan pemeriksaan yang mudah,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5892.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 5893,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَيَنقَلِبُ إِلَىٰٓ أَهْلِهِۦ مَسْرُورًۭا",
+      "transliteration": "Wa yanqalibu ilaaa ahlihee masrooraa",
+      "translation": {
+        "id": "dan dia akan kembali kepada kaumnya (yang sama-sama beriman) dengan gembira."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5893.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 10,
+      "global_number": 5894,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَأَمَّا مَنْ أُوتِىَ كِتَٰبَهُۥ وَرَآءَ ظَهْرِهِۦ",
+      "transliteration": "Wa ammaa man ootiya kitaabahoo waraaa'a zahrih",
+      "translation": {
+        "id": "Adapun orang-orang yang diberikan kitabnya dari belakang,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5894.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 11,
+      "global_number": 5895,
+      "juz": 30,
+      "page": 589,
+      "arabic": "فَسَوْفَ يَدْعُوا۟ ثُبُورًۭا",
+      "transliteration": "Fasawfa yad'oo subooraa",
+      "translation": {
+        "id": "maka dia akan berteriak: \"Celakalah aku\"."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5895.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 12,
+      "global_number": 5896,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَيَصْلَىٰ سَعِيرًا",
+      "transliteration": "Wa yaslaa sa'eeraa",
+      "translation": {
+        "id": "Dan dia akan masuk ke dalam api yang menyala-nyala (neraka)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5896.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 13,
+      "global_number": 5897,
+      "juz": 30,
+      "page": 589,
+      "arabic": "إِنَّهُۥ كَانَ فِىٓ أَهْلِهِۦ مَسْرُورًا",
+      "transliteration": "Innahoo kaana feee ahlihee masrooraa",
+      "translation": {
+        "id": "Sesungguhnya dia dahulu (di dunia) bergembira di kalangan kaumnya (yang sama-sama kafir)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5897.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 14,
+      "global_number": 5898,
+      "juz": 30,
+      "page": 589,
+      "arabic": "إِنَّهُۥ ظَنَّ أَن لَّن يَحُورَ",
+      "transliteration": "Innahoo zanna al lai yahoor",
+      "translation": {
+        "id": "Sesungguhnya dia menyangka bahwa dia sekali-kali tidak akan kembali (kepada Tuhannya)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5898.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 15,
+      "global_number": 5899,
+      "juz": 30,
+      "page": 589,
+      "arabic": "بَلَىٰٓ إِنَّ رَبَّهُۥ كَانَ بِهِۦ بَصِيرًۭا",
+      "transliteration": "Balaaa inna Rabbahoo kaana bihee baseeraa",
+      "translation": {
+        "id": "(Bukan demikian), yang benar, sesungguhnya Tuhannya selalu melihatnya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5899.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 16,
+      "global_number": 5900,
+      "juz": 30,
+      "page": 589,
+      "arabic": "فَلَآ أُقْسِمُ بِٱلشَّفَقِ",
+      "transliteration": "Falaaa uqsimu bishshafaq",
+      "translation": {
+        "id": "Maka sesungguhnya Aku bersumpah dengan cahaya merah di waktu senja,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5900.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 17,
+      "global_number": 5901,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَٱلَّيْلِ وَمَا وَسَقَ",
+      "transliteration": "Wallaili wa maa wasaq",
+      "translation": {
+        "id": "dan dengan malam dan apa yang diselubunginya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5901.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 18,
+      "global_number": 5902,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَٱلْقَمَرِ إِذَا ٱتَّسَقَ",
+      "transliteration": "Walqamari izat tasaq",
+      "translation": {
+        "id": "dan dengan bulan apabila jadi purnama,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5902.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 19,
+      "global_number": 5903,
+      "juz": 30,
+      "page": 589,
+      "arabic": "لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍۢ",
+      "transliteration": "Latarkabunna tabaqan 'an tabaq",
+      "translation": {
+        "id": "sesungguhnya kamu melalui tingkat demi tingkat (dalam kehidupan),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5903.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 20,
+      "global_number": 5904,
+      "juz": 30,
+      "page": 589,
+      "arabic": "فَمَا لَهُمْ لَا يُؤْمِنُونَ",
+      "transliteration": "Famaa lahum laa yu'minoon",
+      "translation": {
+        "id": "Mengapa mereka tidak mau beriman?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5904.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 21,
+      "global_number": 5905,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَإِذَا قُرِئَ عَلَيْهِمُ ٱلْقُرْءَانُ لَا يَسْجُدُونَ ۩",
+      "transliteration": "Wa izaa quri'a 'alaihimul Quraanu laa yasjudoon",
+      "translation": {
+        "id": "dan apabila Al Quran dibacakan kepada mereka, mereka tidak bersujud,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5905.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 22,
+      "global_number": 5906,
+      "juz": 30,
+      "page": 589,
+      "arabic": "بَلِ ٱلَّذِينَ كَفَرُوا۟ يُكَذِّبُونَ",
+      "transliteration": "Balil lazeena kafaroo yukazziboon",
+      "translation": {
+        "id": "bahkan orang-orang kafir itu mendustakan(nya)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5906.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 23,
+      "global_number": 5907,
+      "juz": 30,
+      "page": 589,
+      "arabic": "وَٱللَّهُ أَعْلَمُ بِمَا يُوعُونَ",
+      "transliteration": "Wallaahu a'lamu bimaa yoo'oon",
+      "translation": {
+        "id": "Padahal Allah mengetahui apa yang mereka sembunyikan (dalam hati mereka)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5907.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 24,
+      "global_number": 5908,
+      "juz": 30,
+      "page": 589,
+      "arabic": "فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ",
+      "transliteration": "Fabashshirhum bi'azaabin aleem",
+      "translation": {
+        "id": "Maka beri kabar gembiralah mereka dengan azab yang pedih,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5908.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 25,
+      "global_number": 5909,
+      "juz": 30,
+      "page": 589,
+      "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۭ",
+      "transliteration": "Illal lazeena aamanoo wa 'amilus saalihaati lahum ajrun ghairu mamnoon",
+      "translation": {
+        "id": "tetapi orang-orang yang beriman dan beramal saleh, bagi mereka pahala yang tidak putus-putusnya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5909.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "number": 95,
+  "name": "At-Tin",
+  "name_arabic": "سُورَةُ التِّينِ",
+  "meaning": "The Fig",
+  "revelation": "Makkiyah",
+  "total_verses": 8,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 597,
+  "page_end": 597,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6099,
+      "juz": 30,
+      "page": 597,
+      "arabic": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلتِّينِ وَٱلزَّيْتُونِ",
+      "transliteration": "Wat teeni waz zaitoon",
+      "translation": {
+        "id": "Demi (buah) Tin dan (buah) Zaitun,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6099.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6100,
+      "juz": 30,
+      "page": 597,
+      "arabic": "وَطُورِ سِينِينَ",
+      "transliteration": "Wa toori sineen",
+      "translation": {
+        "id": "dan demi bukit Sinai,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6100.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6101,
+      "juz": 30,
+      "page": 597,
+      "arabic": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ",
+      "transliteration": "Wa haazal balad-il ameen",
+      "translation": {
+        "id": "dan demi kota (Mekah) ini yang aman,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6101.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6102,
+      "juz": 30,
+      "page": 597,
+      "arabic": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍۢ",
+      "transliteration": "Laqad khalaqnal insaana fee ahsani taqweem",
+      "translation": {
+        "id": "sesungguhnya Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6102.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 6103,
+      "juz": 30,
+      "page": 597,
+      "arabic": "ثُمَّ رَدَدْنَٰهُ أَسْفَلَ سَٰفِلِينَ",
+      "transliteration": "Thumma ra dad naahu asfala saafileen",
+      "translation": {
+        "id": "Kemudian Kami kembalikan dia ke tempat yang serendah-rendahnya (neraka),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6103.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 6104,
+      "juz": 30,
+      "page": 597,
+      "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۢ",
+      "transliteration": "Ill-lal lazeena aamanoo wa 'amilus saalihaati; falahum ajrun ghairu mamnoon",
+      "translation": {
+        "id": "kecuali orang-orang yang beriman dan mengerjakan amal saleh; maka bagi mereka pahala yang tiada putus-putusnya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6104.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 6105,
+      "juz": 30,
+      "page": 597,
+      "arabic": "فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ",
+      "transliteration": "Fama yu kaz zibuka b'adu bid deen",
+      "translation": {
+        "id": "Maka apakah yang menyebabkan kamu mendustakan (hari) pembalasan sesudah (adanya keterangan-keterangan) itu?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6105.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 6106,
+      "juz": 30,
+      "page": 597,
+      "arabic": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+      "transliteration": "Alai sal laahu bi-ahkamil haakimeen",
+      "translation": {
+        "id": "Bukankah Allah Hakim yang seadil-adilnya?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6106.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "number": 112,
+  "name": "Al-Ikhlaas",
+  "name_arabic": "سُورَةُ الإِخۡلَاصِ",
+  "meaning": "Sincerity",
+  "revelation": "Makkiyah",
+  "total_verses": 4,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 604,
+  "page_end": 604,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6222,
+      "juz": 30,
+      "page": 604,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "transliteration": "Qul huwal laahu ahad",
+      "translation": {
+        "id": "Katakanlah: \"Dialah Allah, Yang Maha Esa."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6222.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6223,
+      "juz": 30,
+      "page": 604,
+      "arabic": "ٱللَّهُ ٱلصَّمَدُ",
+      "transliteration": "Allah hus-samad",
+      "translation": {
+        "id": "Allah adalah Tuhan yang bergantung kepada-Nya segala sesuatu."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6223.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6224,
+      "juz": 30,
+      "page": 604,
+      "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+      "transliteration": "Lam yalid wa lam yoolad",
+      "translation": {
+        "id": "Dia tiada beranak dan tidak pula diperanakkan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6224.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6225,
+      "juz": 30,
+      "page": 604,
+      "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+      "transliteration": "Wa lam yakul-lahu kufuwan ahad",
+      "translation": {
+        "id": "dan tidak ada seorangpun yang setara dengan Dia\"."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6225.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

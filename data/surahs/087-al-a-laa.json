@@ -1,0 +1,356 @@
+{
+  "number": 87,
+  "name": "Al-A'laa",
+  "name_arabic": "سُورَةُ الأَعۡلَىٰ",
+  "meaning": "The Most High",
+  "revelation": "Makkiyah",
+  "total_verses": 19,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 591,
+  "page_end": 592,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 5949,
+      "juz": 30,
+      "page": 591,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى",
+      "transliteration": "Sabbihisma Rabbikal A'laa",
+      "translation": {
+        "id": "Sucikanlah nama Tuhanmu Yang Maha Tingi,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5949.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 5950,
+      "juz": 30,
+      "page": 591,
+      "arabic": "ٱلَّذِى خَلَقَ فَسَوَّىٰ",
+      "transliteration": "Allazee khalaqa fasawwaa",
+      "translation": {
+        "id": "yang menciptakan, dan menyempurnakan (penciptaan-Nya),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5950.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 5951,
+      "juz": 30,
+      "page": 591,
+      "arabic": "وَٱلَّذِى قَدَّرَ فَهَدَىٰ",
+      "transliteration": "Wallazee qaddara fahadaa",
+      "translation": {
+        "id": "dan yang menentukan kadar (masing-masing) dan memberi petunjuk,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5951.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 5952,
+      "juz": 30,
+      "page": 591,
+      "arabic": "وَٱلَّذِىٓ أَخْرَجَ ٱلْمَرْعَىٰ",
+      "transliteration": "Wallazeee akhrajal mar'aa",
+      "translation": {
+        "id": "dan yang menumbuhkan rumput-rumputan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5952.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 5953,
+      "juz": 30,
+      "page": 591,
+      "arabic": "فَجَعَلَهُۥ غُثَآءً أَحْوَىٰ",
+      "transliteration": "Faja'alahoo ghusaaa'an ahwaa",
+      "translation": {
+        "id": "lalu dijadikan-Nya rumput-rumput itu kering kehitam-hitaman."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5953.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 5954,
+      "juz": 30,
+      "page": 591,
+      "arabic": "سَنُقْرِئُكَ فَلَا تَنسَىٰٓ",
+      "transliteration": "Sanuqri'uka falaa tansaaa",
+      "translation": {
+        "id": "Kami akan membacakan (Al Quran) kepadamu (Muhammad) maka kamu tidak akan lupa,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5954.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 5955,
+      "juz": 30,
+      "page": 591,
+      "arabic": "إِلَّا مَا شَآءَ ٱللَّهُ ۚ إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ وَمَا يَخْفَىٰ",
+      "transliteration": "Illaa maa shaaa'al laah; innahoo ya'lamul jahra wa maa yakhfaa",
+      "translation": {
+        "id": "kecuali kalau Allah menghendaki. Sesungguhnya Dia mengetahui yang terang dan yang tersembunyi."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5955.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 5956,
+      "juz": 30,
+      "page": 591,
+      "arabic": "وَنُيَسِّرُكَ لِلْيُسْرَىٰ",
+      "transliteration": "Wa nu-yassiruka lilyusraa",
+      "translation": {
+        "id": "dan Kami akan memberi kamu taufik ke jalan yang mudah,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5956.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 5957,
+      "juz": 30,
+      "page": 591,
+      "arabic": "فَذَكِّرْ إِن نَّفَعَتِ ٱلذِّكْرَىٰ",
+      "transliteration": "Fazakkir in nafa'atizzikraa",
+      "translation": {
+        "id": "oleh sebab itu berikanlah peringatan karena peringatan itu bermanfaat,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5957.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 10,
+      "global_number": 5958,
+      "juz": 30,
+      "page": 591,
+      "arabic": "سَيَذَّكَّرُ مَن يَخْشَىٰ",
+      "transliteration": "Sa yazzakkaru maiyakhshaa",
+      "translation": {
+        "id": "orang yang takut (kepada Allah) akan mendapat pelajaran,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5958.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 11,
+      "global_number": 5959,
+      "juz": 30,
+      "page": 591,
+      "arabic": "وَيَتَجَنَّبُهَا ٱلْأَشْقَى",
+      "transliteration": "Wa yatajannabuhal ashqaa",
+      "translation": {
+        "id": "dan orang-orang yang celaka (kafir) akan menjauhinya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5959.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 12,
+      "global_number": 5960,
+      "juz": 30,
+      "page": 591,
+      "arabic": "ٱلَّذِى يَصْلَى ٱلنَّارَ ٱلْكُبْرَىٰ",
+      "transliteration": "Allazee yaslan Naaral kubraa",
+      "translation": {
+        "id": "(Yaitu) orang yang akan memasuki api yang besar (neraka)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5960.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 13,
+      "global_number": 5961,
+      "juz": 30,
+      "page": 591,
+      "arabic": "ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ",
+      "transliteration": "Summa laa yamootu feehaa wa laa yahyaa",
+      "translation": {
+        "id": "Kemudian dia tidak akan mati di dalamnya dan tidak (pula) hidup."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5961.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 14,
+      "global_number": 5962,
+      "juz": 30,
+      "page": 591,
+      "arabic": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ",
+      "transliteration": "Qad aflaha man tazakkaa",
+      "translation": {
+        "id": "Sesungguhnya beruntunglah orang yang membersihkan diri (dengan beriman),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5962.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 15,
+      "global_number": 5963,
+      "juz": 30,
+      "page": 591,
+      "arabic": "وَذَكَرَ ٱسْمَ رَبِّهِۦ فَصَلَّىٰ",
+      "transliteration": "Wa zakaras ma Rabbihee fasallaa",
+      "translation": {
+        "id": "dan dia ingat nama Tuhannya, lalu dia sembahyang."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5963.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 16,
+      "global_number": 5964,
+      "juz": 30,
+      "page": 592,
+      "arabic": "بَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا",
+      "transliteration": "Bal tu'siroonal hayaatad dunyaa",
+      "translation": {
+        "id": "Tetapi kamu (orang-orang kafir) memilih kehidupan duniawi."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5964.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 17,
+      "global_number": 5965,
+      "juz": 30,
+      "page": 592,
+      "arabic": "وَٱلْءَاخِرَةُ خَيْرٌۭ وَأَبْقَىٰٓ",
+      "transliteration": "Wal Aakhiratu khairunw wa abqaa",
+      "translation": {
+        "id": "Sedang kehidupan akhirat adalah lebih baik dan lebih kekal."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5965.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 18,
+      "global_number": 5966,
+      "juz": 30,
+      "page": 592,
+      "arabic": "إِنَّ هَٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ",
+      "transliteration": "Inna haazaa lafis suhu fil oolaa",
+      "translation": {
+        "id": "Sesungguhnya ini benar-benar terdapat dalam kitab-kitab yang dahulu,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5966.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 19,
+      "global_number": 5967,
+      "juz": 30,
+      "page": 592,
+      "arabic": "صُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ",
+      "transliteration": "Suhufi Ibraaheema wa Moosaa",
+      "translation": {
+        "id": "(yaitu) Kitab-kitab Ibrahim dan Musa"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5967.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

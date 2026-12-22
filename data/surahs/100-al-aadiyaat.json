@@ -1,0 +1,212 @@
+{
+  "number": 100,
+  "name": "Al-Aadiyaat",
+  "name_arabic": "سُورَةُ العَادِيَاتِ",
+  "meaning": "The Chargers",
+  "revelation": "Makkiyah",
+  "total_verses": 11,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 599,
+  "page_end": 600,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6147,
+      "juz": 30,
+      "page": 599,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْعَٰدِيَٰتِ ضَبْحًۭا",
+      "transliteration": "Wal'aadi yaati dabha",
+      "translation": {
+        "id": "Demi kuda perang yang berlari kencang dengan terengah-engah,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6147.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6148,
+      "juz": 30,
+      "page": 599,
+      "arabic": "فَٱلْمُورِيَٰتِ قَدْحًۭا",
+      "transliteration": "Fal moori yaati qadha",
+      "translation": {
+        "id": "dan kuda yang mencetuskan api dengan pukulan (kuku kakinya),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6148.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6149,
+      "juz": 30,
+      "page": 599,
+      "arabic": "فَٱلْمُغِيرَٰتِ صُبْحًۭا",
+      "transliteration": "Fal mugheeraati subha",
+      "translation": {
+        "id": "dan kuda yang menyerang dengan tiba-tiba di waktu pagi,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6149.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6150,
+      "juz": 30,
+      "page": 599,
+      "arabic": "فَأَثَرْنَ بِهِۦ نَقْعًۭا",
+      "transliteration": "Fa atharna bihee naq'a",
+      "translation": {
+        "id": "maka ia menerbangkan debu,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6150.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 6151,
+      "juz": 30,
+      "page": 599,
+      "arabic": "فَوَسَطْنَ بِهِۦ جَمْعًا",
+      "transliteration": "Fawa satna bihee jam'a",
+      "translation": {
+        "id": "dan menyerbu ke tengah-tengah kumpulan musuh,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6151.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 6152,
+      "juz": 30,
+      "page": 599,
+      "arabic": "إِنَّ ٱلْإِنسَٰنَ لِرَبِّهِۦ لَكَنُودٌۭ",
+      "transliteration": "Innal-insana lirabbihee lakanood",
+      "translation": {
+        "id": "sesungguhnya manusia itu sangat ingkar, tidak berterima kasih kepada Tuhannya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6152.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 6153,
+      "juz": 30,
+      "page": 599,
+      "arabic": "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌۭ",
+      "transliteration": "Wa innahu 'alaa zaalika la shaheed",
+      "translation": {
+        "id": "dan sesungguhnya manusia itu menyaksikan (sendiri) keingkarannya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6153.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 6154,
+      "juz": 30,
+      "page": 599,
+      "arabic": "وَإِنَّهُۥ لِحُبِّ ٱلْخَيْرِ لَشَدِيدٌ",
+      "transliteration": "Wa innahu lihubbil khairi la shadeed",
+      "translation": {
+        "id": "dan sesungguhnya dia sangat bakhil karena cintanya kepada harta."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6154.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 6155,
+      "juz": 30,
+      "page": 599,
+      "arabic": "۞ أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِى ٱلْقُبُورِ",
+      "transliteration": "Afala ya'lamu iza b'uthira ma filquboor",
+      "translation": {
+        "id": "Maka apakah dia tidak mengetahui apabila dibangkitkan apa yang ada di dalam kubur,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6155.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 10,
+      "global_number": 6156,
+      "juz": 30,
+      "page": 600,
+      "arabic": "وَحُصِّلَ مَا فِى ٱلصُّدُورِ",
+      "transliteration": "Wa hussila maa fis sudoor",
+      "translation": {
+        "id": "dan dilahirkan apa yang ada di dalam dada,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6156.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 11,
+      "global_number": 6157,
+      "juz": 30,
+      "page": 600,
+      "arabic": "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍۢ لَّخَبِيرٌۢ",
+      "transliteration": "Inna rabbahum bihim yauma 'izil la khabeer",
+      "translation": {
+        "id": "sesungguhnya Tuhan mereka pada hari itu Maha Mengetahui keadaan mereka."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6157.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

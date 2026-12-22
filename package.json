@@ -1,0 +1,18 @@
+{
+  "name": "quran-data-api",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server/index.js",
+    "dev": "node --watch src/server/index.js",
+    "format": "prettier --write \"src/**/*.js\" \"test/**/*.js\" package.json \"public/**/*.json\"",
+    "format:check": "prettier --check \"src/**/*.js\" \"test/**/*.js\" package.json \"public/**/*.json\""
+  },
+  "dependencies": {
+    "express": "5.1.0"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}

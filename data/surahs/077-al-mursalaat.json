@@ -1,0 +1,914 @@
+{
+  "number": 77,
+  "name": "Al-Mursalaat",
+  "name_arabic": "سُورَةُ المُرۡسَلَاتِ",
+  "meaning": "The Emissaries",
+  "revelation": "Makkiyah",
+  "total_verses": 50,
+  "juz_start": 29,
+  "juz_end": 29,
+  "page_start": 580,
+  "page_end": 581,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 5623,
+      "juz": 29,
+      "page": 580,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْمُرْسَلَٰتِ عُرْفًۭا",
+      "transliteration": "Wal mursalaati'urfaa",
+      "translation": {
+        "id": "Demi malaikat-malaikat yang diutus untuk membawa kebaikan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5623.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 5624,
+      "juz": 29,
+      "page": 580,
+      "arabic": "فَٱلْعَٰصِفَٰتِ عَصْفًۭا",
+      "transliteration": "Fal'aasifaati 'asfaa",
+      "translation": {
+        "id": "dan (malaikat-malaikat) yang terbang dengan kencangnya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5624.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 5625,
+      "juz": 29,
+      "page": 580,
+      "arabic": "وَٱلنَّٰشِرَٰتِ نَشْرًۭا",
+      "transliteration": "Wannaashiraati nashraa",
+      "translation": {
+        "id": "dan (malaikat-malaikat) yang menyebarkan (rahmat Tuhannya) dengan seluas-luasnya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5625.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 5626,
+      "juz": 29,
+      "page": 580,
+      "arabic": "فَٱلْفَٰرِقَٰتِ فَرْقًۭا",
+      "transliteration": "Falfaariqaati farqaa",
+      "translation": {
+        "id": "dan (malaikat-malaikat) yang membedakan (antara yang hak dan yang bathil) dengan sejelas-jelasnya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5626.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 5627,
+      "juz": 29,
+      "page": 580,
+      "arabic": "فَٱلْمُلْقِيَٰتِ ذِكْرًا",
+      "transliteration": "Falmulqiyaati zikra",
+      "translation": {
+        "id": "dan (malaikat-malaikat) yang menyampaikan wahyu,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5627.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 5628,
+      "juz": 29,
+      "page": 580,
+      "arabic": "عُذْرًا أَوْ نُذْرًا",
+      "transliteration": "'Uzran aw nuzraa",
+      "translation": {
+        "id": "untuk menolak alasan-alasan atau memberi peringatan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5628.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 5629,
+      "juz": 29,
+      "page": 580,
+      "arabic": "إِنَّمَا تُوعَدُونَ لَوَٰقِعٌۭ",
+      "transliteration": "Innamaa too'adoona lawaaqi'",
+      "translation": {
+        "id": "sesungguhnya apa yang dijanjikan kepadamu itu pasti terjadi."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5629.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 5630,
+      "juz": 29,
+      "page": 580,
+      "arabic": "فَإِذَا ٱلنُّجُومُ طُمِسَتْ",
+      "transliteration": "Fa izam nujoomu tumisat",
+      "translation": {
+        "id": "Maka apabila bintang-bintang telah dihapuskan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5630.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 5631,
+      "juz": 29,
+      "page": 580,
+      "arabic": "وَإِذَا ٱلسَّمَآءُ فُرِجَتْ",
+      "transliteration": "Wa izas samaaa'u furijat",
+      "translation": {
+        "id": "dan apabila langit telah dibelah,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5631.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 10,
+      "global_number": 5632,
+      "juz": 29,
+      "page": 580,
+      "arabic": "وَإِذَا ٱلْجِبَالُ نُسِفَتْ",
+      "transliteration": "Wa izal jibaalu nusifat",
+      "translation": {
+        "id": "dan apabila gunung-gunung telah dihancurkan menjadi debu,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5632.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 11,
+      "global_number": 5633,
+      "juz": 29,
+      "page": 580,
+      "arabic": "وَإِذَا ٱلرُّسُلُ أُقِّتَتْ",
+      "transliteration": "Wa izar Rusulu uqqitat",
+      "translation": {
+        "id": "dan apabila rasul-rasul telah ditetapkan waktu (mereka)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5633.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 12,
+      "global_number": 5634,
+      "juz": 29,
+      "page": 580,
+      "arabic": "لِأَىِّ يَوْمٍ أُجِّلَتْ",
+      "transliteration": "Li ayyi yawmin ujjilat",
+      "translation": {
+        "id": "(Niscaya dikatakan kepada mereka:) \"Sampai hari apakah ditangguhkan (mengazab orang-orang kafir itu)?\""
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5634.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 13,
+      "global_number": 5635,
+      "juz": 29,
+      "page": 580,
+      "arabic": "لِيَوْمِ ٱلْفَصْلِ",
+      "transliteration": "Li yawmil Fasl",
+      "translation": {
+        "id": "Sampai hari keputusan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5635.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 14,
+      "global_number": 5636,
+      "juz": 29,
+      "page": 580,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ",
+      "transliteration": "Wa maaa adraaka maa yawmul fasl",
+      "translation": {
+        "id": "Dan tahukah kamu apakah hari keputusan itu?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5636.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 15,
+      "global_number": 5637,
+      "juz": 29,
+      "page": 580,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailuny yawma 'izillilmukazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5637.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 16,
+      "global_number": 5638,
+      "juz": 29,
+      "page": 580,
+      "arabic": "أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ",
+      "transliteration": "Alam nuhlikil awwaleen",
+      "translation": {
+        "id": "Bukankah Kami telah membinasakan orang-orang yang dahulu?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5638.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 17,
+      "global_number": 5639,
+      "juz": 29,
+      "page": 580,
+      "arabic": "ثُمَّ نُتْبِعُهُمُ ٱلْءَاخِرِينَ",
+      "transliteration": "Summa nutbi'uhumul aakhireen",
+      "translation": {
+        "id": "Lalu Kami iringkan (azab Kami terhadap) mereka dengan (mengazab) orang-orang yang datang kemudian."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5639.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 18,
+      "global_number": 5640,
+      "juz": 29,
+      "page": 580,
+      "arabic": "كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ",
+      "transliteration": "Kazzlika naf'alu bilmujrimeen",
+      "translation": {
+        "id": "Demikianlah Kami berbuat terhadap orang-orang yang berdosa."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5640.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 19,
+      "global_number": 5641,
+      "juz": 29,
+      "page": 580,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailunw yawma 'izil lil mukazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5641.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 20,
+      "global_number": 5642,
+      "juz": 29,
+      "page": 581,
+      "arabic": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍۢ مَّهِينٍۢ",
+      "transliteration": "Alam nakhlukkum mimmaaa'im maheen",
+      "translation": {
+        "id": "Bukankah Kami menciptakan kamu dari air yang hina?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5642.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 21,
+      "global_number": 5643,
+      "juz": 29,
+      "page": 581,
+      "arabic": "فَجَعَلْنَٰهُ فِى قَرَارٍۢ مَّكِينٍ",
+      "transliteration": "Faja'alnaahu fee qaraarim makeen",
+      "translation": {
+        "id": "kemudian Kami letakkan dia dalam tempat yang kokoh (rahim),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5643.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 22,
+      "global_number": 5644,
+      "juz": 29,
+      "page": 581,
+      "arabic": "إِلَىٰ قَدَرٍۢ مَّعْلُومٍۢ",
+      "transliteration": "Illaa qadrim ma'loom",
+      "translation": {
+        "id": "sampai waktu yang ditentukan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5644.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 23,
+      "global_number": 5645,
+      "juz": 29,
+      "page": 581,
+      "arabic": "فَقَدَرْنَا فَنِعْمَ ٱلْقَٰدِرُونَ",
+      "transliteration": "Faqadarnaa fani'mal qaadiroon",
+      "translation": {
+        "id": "lalu Kami tentukan (bentuknya), maka Kami-lah sebaik-baik yang menentukan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5645.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 24,
+      "global_number": 5646,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailuny yawma 'izil lilmukazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5646.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 25,
+      "global_number": 5647,
+      "juz": 29,
+      "page": 581,
+      "arabic": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا",
+      "transliteration": "Alam naj'alil arda kifaataa",
+      "translation": {
+        "id": "Bukankah Kami menjadikan bumi (tempat) berkumpul,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5647.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 26,
+      "global_number": 5648,
+      "juz": 29,
+      "page": 581,
+      "arabic": "أَحْيَآءًۭ وَأَمْوَٰتًۭا",
+      "transliteration": "Ahyaaa'anw wa amwaataa",
+      "translation": {
+        "id": "orang-orang hidup dan orang-orang mati?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5648.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 27,
+      "global_number": 5649,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَٰمِخَٰتٍۢ وَأَسْقَيْنَٰكُم مَّآءًۭ فُرَاتًۭا",
+      "transliteration": "Wa ja'alnaa feehaa rawaasiya shaamikhaatinw wa asqainaakum maaa'an furaataa",
+      "translation": {
+        "id": "dan Kami jadikan padanya gunung-gunung yang tinggi, dan Kami beri minum kamu dengan air tawar?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5649.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 28,
+      "global_number": 5650,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailuny yawma 'izil lilmukazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5650.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 29,
+      "global_number": 5651,
+      "juz": 29,
+      "page": 581,
+      "arabic": "ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "transliteration": "Intaliqooo ilaa maa kuntum bihee tukazziboon",
+      "translation": {
+        "id": "(Dikatakan kepada mereka pada hari kiamat): \"Pergilah kamu mendapatkan azab yang dahulunya kamu mendustakannya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5651.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 30,
+      "global_number": 5652,
+      "juz": 29,
+      "page": 581,
+      "arabic": "ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّۢ ذِى ثَلَٰثِ شُعَبٍۢ",
+      "transliteration": "Intaliqooo ilaa zillin zee salaasi shu'ab",
+      "translation": {
+        "id": "Pergilah kamu mendapatkan naungan yang mempunyai tiga cabang,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5652.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 31,
+      "global_number": 5653,
+      "juz": 29,
+      "page": 581,
+      "arabic": "لَّا ظَلِيلٍۢ وَلَا يُغْنِى مِنَ ٱللَّهَبِ",
+      "transliteration": "Laa zaleelinw wa laa yughnee minal lahab",
+      "translation": {
+        "id": "yang tidak melindungi dan tidak pula menolak nyala api neraka\"."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5653.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 32,
+      "global_number": 5654,
+      "juz": 29,
+      "page": 581,
+      "arabic": "إِنَّهَا تَرْمِى بِشَرَرٍۢ كَٱلْقَصْرِ",
+      "transliteration": "Innahaa tarmee bishararin kalqasr",
+      "translation": {
+        "id": "Sesungguhnya neraka itu melontarkan bunga api sebesar dan setinggi istana."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5654.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 33,
+      "global_number": 5655,
+      "juz": 29,
+      "page": 581,
+      "arabic": "كَأَنَّهُۥ جِمَٰلَتٌۭ صُفْرٌۭ",
+      "transliteration": "Ka annahoo jimaalatun sufr",
+      "translation": {
+        "id": "Seolah-olah ia iringan unta yang kuning."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5655.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 34,
+      "global_number": 5656,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailuny yawma 'izil lilmukazibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5656.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 35,
+      "global_number": 5657,
+      "juz": 29,
+      "page": 581,
+      "arabic": "هَٰذَا يَوْمُ لَا يَنطِقُونَ",
+      "transliteration": "Haazaa yawmu laa uantiqoon",
+      "translation": {
+        "id": "Ini adalah hari, yang mereka tidak dapat berbicara (pada hari itu),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5657.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 36,
+      "global_number": 5658,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ",
+      "transliteration": "Wa laa yu'zanu lahum fa ya'taziroon",
+      "translation": {
+        "id": "dan tidak diizinkan kepada mereka minta uzur sehingga mereka (dapat) minta uzur."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5658.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 37,
+      "global_number": 5659,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailunw yawma 'izil lilmukazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5659.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 38,
+      "global_number": 5660,
+      "juz": 29,
+      "page": 581,
+      "arabic": "هَٰذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَٰكُمْ وَٱلْأَوَّلِينَ",
+      "transliteration": "Haaza yawmul fasli jama 'naakum wal awwaleen",
+      "translation": {
+        "id": "Ini adalah hari keputusan; (pada hari ini) Kami mengumpulkan kamu dan orang-orang terdahulu."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5660.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 39,
+      "global_number": 5661,
+      "juz": 29,
+      "page": 581,
+      "arabic": "فَإِن كَانَ لَكُمْ كَيْدٌۭ فَكِيدُونِ",
+      "transliteration": "Fa in kaana lakum kaidun fakeedoon",
+      "translation": {
+        "id": "Jika kamu mempunyai tipu daya, maka lakukanlah tipu dayamu itu terhadap-Ku."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5661.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 40,
+      "global_number": 5662,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailuny yawma'izil lilmukazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5662.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 41,
+      "global_number": 5663,
+      "juz": 29,
+      "page": 581,
+      "arabic": "إِنَّ ٱلْمُتَّقِينَ فِى ظِلَٰلٍۢ وَعُيُونٍۢ",
+      "transliteration": "Innal muttaqeena fee zilaalinw wa 'uyoon",
+      "translation": {
+        "id": "Sesungguhnya orang-orang yang bertakwa berada dalam naungan (yang teduh) dan (di sekitar) mata-mata air."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5663.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 42,
+      "global_number": 5664,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+      "transliteration": "Wa fawaakiha mimmaa yastahoon",
+      "translation": {
+        "id": "Dan (mendapat) buah-buahan dari (macam-macam) yang mereka ingini."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5664.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 43,
+      "global_number": 5665,
+      "juz": 29,
+      "page": 581,
+      "arabic": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ",
+      "transliteration": "Kuloo washraboo haneee 'am bimaa kuntum ta'maloon",
+      "translation": {
+        "id": "(Dikatakan kepada mereka): \"Makan dan minumlah kamu dengan enak karena apa yang telah kamu kerjakan\"."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5665.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 44,
+      "global_number": 5666,
+      "juz": 29,
+      "page": 581,
+      "arabic": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "transliteration": "Innaa kazaalika najzil muhsineen",
+      "translation": {
+        "id": "Sesungguhnya demikianlah Kami memberi balasan kepada orang-orang yang berbuat baik."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5666.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 45,
+      "global_number": 5667,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailuny yawma 'izil lilmuzkazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5667.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 46,
+      "global_number": 5668,
+      "juz": 29,
+      "page": 581,
+      "arabic": "كُلُوا۟ وَتَمَتَّعُوا۟ قَلِيلًا إِنَّكُم مُّجْرِمُونَ",
+      "transliteration": "Kuloo wa tamatta'oo qaleelan innakum mujrimoon",
+      "translation": {
+        "id": "(Dikatakan kepada orang-orang kafir): \"Makanlah dan bersenang-senanglah kamu (di dunia dalam waktu) yang pendek; sesungguhnya kamu adalah orang-orang yang berdosa\"."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5668.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 47,
+      "global_number": 5669,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailunny yawma 'izil lilmukazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5669.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 48,
+      "global_number": 5670,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ",
+      "transliteration": "Wa izaa qeela lahumur ka'oo aa yarka'oon",
+      "translation": {
+        "id": "Dan apabila dikatakan kepada mereka: \"Rukuklah, niscaya mereka tidak mau ruku'."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5670.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 49,
+      "global_number": 5671,
+      "juz": 29,
+      "page": 581,
+      "arabic": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "transliteration": "Wailunny yawma 'izil lilmukazzibeen",
+      "translation": {
+        "id": "Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5671.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 50,
+      "global_number": 5672,
+      "juz": 29,
+      "page": 581,
+      "arabic": "فَبِأَىِّ حَدِيثٍۭ بَعْدَهُۥ يُؤْمِنُونَ",
+      "transliteration": "Fabi ayyi hadeesim ba'dahoo yu'minoon",
+      "translation": {
+        "id": "Maka kepada perkataan apakah selain Al Quran ini mereka akan beriman?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5672.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1418 @@
+{
+  "number": 55,
+  "name": "Ar-Rahmaan",
+  "name_arabic": "سُورَةُ الرَّحۡمَٰن",
+  "meaning": "The Beneficent",
+  "revelation": "Madaniyah",
+  "total_verses": 78,
+  "juz_start": 27,
+  "juz_end": 27,
+  "page_start": 531,
+  "page_end": 534,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 4902,
+      "juz": 27,
+      "page": 531,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱلرَّحْمَٰنُ",
+      "transliteration": "Ar Rahmaan",
+      "translation": {
+        "id": "(Tuhan) Yang Maha Pemurah,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4902.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 4903,
+      "juz": 27,
+      "page": 531,
+      "arabic": "عَلَّمَ ٱلْقُرْءَانَ",
+      "transliteration": "'Allamal Quran",
+      "translation": {
+        "id": "Yang telah mengajarkan al Quran."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4903.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 4904,
+      "juz": 27,
+      "page": 531,
+      "arabic": "خَلَقَ ٱلْإِنسَٰنَ",
+      "transliteration": "Khalaqal insaan",
+      "translation": {
+        "id": "Dia menciptakan manusia."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4904.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 4905,
+      "juz": 27,
+      "page": 531,
+      "arabic": "عَلَّمَهُ ٱلْبَيَانَ",
+      "transliteration": "'Allamalhul bayaan",
+      "translation": {
+        "id": "Mengajarnya pandai berbicara."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4905.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 4906,
+      "juz": 27,
+      "page": 531,
+      "arabic": "ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍۢ",
+      "transliteration": "Ashshamsu walqamaru bihusbaan",
+      "translation": {
+        "id": "Matahari dan bulan (beredar) menurut perhitungan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4906.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 4907,
+      "juz": 27,
+      "page": 531,
+      "arabic": "وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ",
+      "transliteration": "Wannajmu washshajaru yasjudan",
+      "translation": {
+        "id": "Dan tumbuh-tumbuhan dan pohon-pohonan kedua-duanya tunduk kepada-Nya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4907.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 4908,
+      "juz": 27,
+      "page": 531,
+      "arabic": "وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلْمِيزَانَ",
+      "transliteration": "Wassamaaa'a rafa'ahaa wa wada'al Meezan",
+      "translation": {
+        "id": "Dan Allah telah meninggikan langit dan Dia meletakkan neraca (keadilan)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4908.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 4909,
+      "juz": 27,
+      "page": 531,
+      "arabic": "أَلَّا تَطْغَوْا۟ فِى ٱلْمِيزَانِ",
+      "transliteration": "Allaa tatghaw fil meezaan",
+      "translation": {
+        "id": "Supaya kamu jangan melampaui batas tentang neraca itu."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4909.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 4910,
+      "juz": 27,
+      "page": 531,
+      "arabic": "وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ",
+      "transliteration": "Wa aqeemul wazna bilqisti wa laa tukhsirul meezaan",
+      "translation": {
+        "id": "Dan tegakkanlah timbangan itu dengan adil dan janganlah kamu mengurangi neraca itu."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4910.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 10,
+      "global_number": 4911,
+      "juz": 27,
+      "page": 531,
+      "arabic": "وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ",
+      "transliteration": "Wal arda wada'ahaa lilanaame",
+      "translation": {
+        "id": "Dan Allah telah meratakan bumi untuk makhluk(Nya)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4911.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 11,
+      "global_number": 4912,
+      "juz": 27,
+      "page": 531,
+      "arabic": "فِيهَا فَٰكِهَةٌۭ وَٱلنَّخْلُ ذَاتُ ٱلْأَكْمَامِ",
+      "transliteration": "Feehaa faakihatunw wan nakhlu zaatul akmaam",
+      "translation": {
+        "id": "Di bumi itu ada buah-buahan dan pohon kurma yang mempunyai kelopak mayang."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4912.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 12,
+      "global_number": 4913,
+      "juz": 27,
+      "page": 531,
+      "arabic": "وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ",
+      "transliteration": "Walhabbu zul 'asfi war Raihaanu",
+      "translation": {
+        "id": "Dan biji-bijian yang berkulit dan bunga-bunga yang harum baunya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4913.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 13,
+      "global_number": 4914,
+      "juz": 27,
+      "page": 531,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4914.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 14,
+      "global_number": 4915,
+      "juz": 27,
+      "page": 531,
+      "arabic": "خَلَقَ ٱلْإِنسَٰنَ مِن صَلْصَٰلٍۢ كَٱلْفَخَّارِ",
+      "transliteration": "Khalaqal insaana min salsaalin kalfakhkhaari",
+      "translation": {
+        "id": "Dia menciptakan manusia dari tanah kering seperti tembikar,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4915.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 15,
+      "global_number": 4916,
+      "juz": 27,
+      "page": 531,
+      "arabic": "وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍۢ مِّن نَّارٍۢ",
+      "transliteration": "Wa khalaqal jaaan mim maarijim min naar",
+      "translation": {
+        "id": "dan Dia menciptakan jin dari nyala api."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4916.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 16,
+      "global_number": 4917,
+      "juz": 27,
+      "page": 531,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4917.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 17,
+      "global_number": 4918,
+      "juz": 27,
+      "page": 532,
+      "arabic": "رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ",
+      "transliteration": "Rabbul mashriqayni wa Rabbul maghribayni",
+      "translation": {
+        "id": "Tuhan yang memelihara kedua tempat terbit matahari dan Tuhan yang memelihara kedua tempat terbenamnya"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4918.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 18,
+      "global_number": 4919,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4919.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 19,
+      "global_number": 4920,
+      "juz": 27,
+      "page": 532,
+      "arabic": "مَرَجَ ٱلْبَحْرَيْنِ يَلْتَقِيَانِ",
+      "transliteration": "Marajal bahrayni yalta qiyaani",
+      "translation": {
+        "id": "Dia membiarkan dua lautan mengalir yang keduanya kemudian bertemu,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4920.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 20,
+      "global_number": 4921,
+      "juz": 27,
+      "page": 532,
+      "arabic": "بَيْنَهُمَا بَرْزَخٌۭ لَّا يَبْغِيَانِ",
+      "transliteration": "Bainahumaa barzakhul laa yabghiyaan",
+      "translation": {
+        "id": "antara keduanya ada batas yang tidak dilampaui masing-masing."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4921.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 21,
+      "global_number": 4922,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4922.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 22,
+      "global_number": 4923,
+      "juz": 27,
+      "page": 532,
+      "arabic": "يَخْرُجُ مِنْهُمَا ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ",
+      "transliteration": "Yakhruju minhumal lu 'lu u wal marjaanu",
+      "translation": {
+        "id": "Dari keduanya keluar mutiara dan marjan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4923.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 23,
+      "global_number": 4924,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4924.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 24,
+      "global_number": 4925,
+      "juz": 27,
+      "page": 532,
+      "arabic": "وَلَهُ ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ فِى ٱلْبَحْرِ كَٱلْأَعْلَٰمِ",
+      "transliteration": "Wa lahul jawaaril mun sha'aatu fil bahri kal a'laam",
+      "translation": {
+        "id": "Dan kepunyaan-Nya lah bahtera-bahtera yang tinggi layarnya di lautan laksana gunung-gunung."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4925.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 25,
+      "global_number": 4926,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4926.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 26,
+      "global_number": 4927,
+      "juz": 27,
+      "page": 532,
+      "arabic": "كُلُّ مَنْ عَلَيْهَا فَانٍۢ",
+      "transliteration": "Kullu man 'alaihaa faan",
+      "translation": {
+        "id": "Semua yang ada di bumi itu akan binasa."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4927.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 27,
+      "global_number": 4928,
+      "juz": 27,
+      "page": 532,
+      "arabic": "وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَٰلِ وَٱلْإِكْرَامِ",
+      "transliteration": "Wa yabqaa wajhu rabbika zul jalaali wal ikraam",
+      "translation": {
+        "id": "Dan tetap kekal Dzat Tuhanmu yang mempunyai kebesaran dan kemuliaan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4928.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 28,
+      "global_number": 4929,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4929.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 29,
+      "global_number": 4930,
+      "juz": 27,
+      "page": 532,
+      "arabic": "يَسْـَٔلُهُۥ مَن فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۚ كُلَّ يَوْمٍ هُوَ فِى شَأْنٍۢ",
+      "transliteration": "Yas'aluhoo man fissamaawaati walard; kulla ywmin huwa fee shaan",
+      "translation": {
+        "id": "Semua yang ada di langit dan bumi selalu meminta kepada-Nya. Setiap waktu Dia dalam kesibukan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4930.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 30,
+      "global_number": 4931,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Rabb-mu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4931.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 31,
+      "global_number": 4932,
+      "juz": 27,
+      "page": 532,
+      "arabic": "سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ",
+      "transliteration": "Sanafrughu lakum ayyuhas saqalaan",
+      "translation": {
+        "id": "Kami akan memperhatikan sepenuhnya kepadamu hai manusia dan jin."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4932.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 32,
+      "global_number": 4933,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4933.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 33,
+      "global_number": 4934,
+      "juz": 27,
+      "page": 532,
+      "arabic": "يَٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ إِنِ ٱسْتَطَعْتُمْ أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ فَٱنفُذُوا۟ ۚ لَا تَنفُذُونَ إِلَّا بِسُلْطَٰنٍۢ",
+      "transliteration": "Yaa ma'sharal jinni wal insi inis tata'tum an tanfuzoo min aqtaaris samaawaati wal ardi fanfuzoo; laa tanfuzoona illaa bisultaan",
+      "translation": {
+        "id": "Hai jama'ah jin dan manusia, jika kamu sanggup menembus (melintasi) penjuru langit dan bumi, maka lintasilah, kamu tidak dapat menembusnya kecuali dengan kekuatan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4934.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 34,
+      "global_number": 4935,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4935.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 35,
+      "global_number": 4936,
+      "juz": 27,
+      "page": 532,
+      "arabic": "يُرْسَلُ عَلَيْكُمَا شُوَاظٌۭ مِّن نَّارٍۢ وَنُحَاسٌۭ فَلَا تَنتَصِرَانِ",
+      "transliteration": "Yursalu 'alaikumaa shuwaazum min naarifiw-wa nuhaasun falaa tantasiraan",
+      "translation": {
+        "id": "Kepada kamu, (jin dan manusia) dilepaskan nyala api dan cairan tembaga maka kamu tidak dapat menyelamatkan diri (dari padanya)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4936.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 36,
+      "global_number": 4937,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4937.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 37,
+      "global_number": 4938,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتْ وَرْدَةًۭ كَٱلدِّهَانِ",
+      "transliteration": "Fa-izan shaqqatis samaaa'u fakaanat wardatan kaddihaan",
+      "translation": {
+        "id": "Maka apabila langit telah terbelah dan menjadi merah mawar seperti (kilapan) minyak."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4938.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 38,
+      "global_number": 4939,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4939.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 39,
+      "global_number": 4940,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَيَوْمَئِذٍۢ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌۭ وَلَا جَآنٌّۭ",
+      "transliteration": "Fa-yawma'izil laa yus'alu 'an zambiheee insunw wa laa jaann",
+      "translation": {
+        "id": "Pada waktu itu manusia dan jin tidak ditanya tentang dosanya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4940.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 40,
+      "global_number": 4941,
+      "juz": 27,
+      "page": 532,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4941.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 41,
+      "global_number": 4942,
+      "juz": 27,
+      "page": 533,
+      "arabic": "يُعْرَفُ ٱلْمُجْرِمُونَ بِسِيمَٰهُمْ فَيُؤْخَذُ بِٱلنَّوَٰصِى وَٱلْأَقْدَامِ",
+      "transliteration": "Yu'raful mujrimoona biseemaahum fa'yu'khazu binna waasi wal aqdaam",
+      "translation": {
+        "id": "Orang-orang yang berdosa dikenal dengan tanda-tandannya, lalu dipegang ubun-ubun dan kaki mereka."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4942.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 42,
+      "global_number": 4943,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4943.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 43,
+      "global_number": 4944,
+      "juz": 27,
+      "page": 533,
+      "arabic": "هَٰذِهِۦ جَهَنَّمُ ٱلَّتِى يُكَذِّبُ بِهَا ٱلْمُجْرِمُونَ",
+      "transliteration": "Haazihee jahannamul latee yukazzibu bihal mujrimoon",
+      "translation": {
+        "id": "Inilah neraka Jahannam yang didustakan oleh orang-orang berdosa."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4944.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 44,
+      "global_number": 4945,
+      "juz": 27,
+      "page": 533,
+      "arabic": "يَطُوفُونَ بَيْنَهَا وَبَيْنَ حَمِيمٍ ءَانٍۢ",
+      "transliteration": "Yatoofoona bainahaa wa baina hameemim aan",
+      "translation": {
+        "id": "Mereka berkeliling di antaranya dan di antara air mendidih yang memuncak panasnya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4945.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 45,
+      "global_number": 4946,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4946.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 46,
+      "global_number": 4947,
+      "juz": 27,
+      "page": 533,
+      "arabic": "وَلِمَنْ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ",
+      "transliteration": "Wa liman khaafa maqaama rabbihee jannataan",
+      "translation": {
+        "id": "Dan bagi orang yang takut akan saat menghadap Tuhannya ada dua surga."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4947.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 47,
+      "global_number": 4948,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4948.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 48,
+      "global_number": 4949,
+      "juz": 27,
+      "page": 533,
+      "arabic": "ذَوَاتَآ أَفْنَانٍۢ",
+      "transliteration": "Zawaataaa afnaan",
+      "translation": {
+        "id": "kedua surga itu mempunyai pohon-pohonan dan buah-buahan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4949.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 49,
+      "global_number": 4950,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4950.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 50,
+      "global_number": 4951,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فِيهِمَا عَيْنَانِ تَجْرِيَانِ",
+      "transliteration": "Feehimaa 'aynaani tajriyaan",
+      "translation": {
+        "id": "Di dalam kedua surga itu ada dua buah mata air yang mengalir"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4951.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 51,
+      "global_number": 4952,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4952.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 52,
+      "global_number": 4953,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فِيهِمَا مِن كُلِّ فَٰكِهَةٍۢ زَوْجَانِ",
+      "transliteration": "Feehimaa min kulli faakihatin zawjaan",
+      "translation": {
+        "id": "Di dalam kedua surga itu terdapat segala macam buah-buahan yang berpasangan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4953.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 53,
+      "global_number": 4954,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4954.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 54,
+      "global_number": 4955,
+      "juz": 27,
+      "page": 533,
+      "arabic": "مُتَّكِـِٔينَ عَلَىٰ فُرُشٍۭ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍۢ ۚ وَجَنَى ٱلْجَنَّتَيْنِ دَانٍۢ",
+      "transliteration": "Muttaki'eena 'alaa furushim bataaa'inuhaa min istabraq; wajanal jannataini daan",
+      "translation": {
+        "id": "Mereka bertelekan di atas permadani yang sebelah dalamnya dari sutera. Dan buah-buahan di kedua surga itu dapat (dipetik) dari dekat."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4955.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 55,
+      "global_number": 4956,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4956.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 56,
+      "global_number": 4957,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فِيهِنَّ قَٰصِرَٰتُ ٱلطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنسٌۭ قَبْلَهُمْ وَلَا جَآنٌّۭ",
+      "transliteration": "Feehinna qaasiratut tarfi lam yatmishunna insun qablahum wa laa jaaann",
+      "translation": {
+        "id": "Di dalam surga itu ada bidadari-bidadari yang sopan menundukkan pandangannya, tidak pernah disentuh oleh manusia sebelum mereka (penghuni-penghuni surga yang menjadi suami mereka), dan tidak pula oleh jin."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4957.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 57,
+      "global_number": 4958,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4958.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 58,
+      "global_number": 4959,
+      "juz": 27,
+      "page": 533,
+      "arabic": "كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ",
+      "transliteration": "ka annahunnal yaaqootu wal marjaan",
+      "translation": {
+        "id": "Seakan-akan bidadari itu permata yakut dan marjan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4959.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 59,
+      "global_number": 4960,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4960.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 60,
+      "global_number": 4961,
+      "juz": 27,
+      "page": 533,
+      "arabic": "هَلْ جَزَآءُ ٱلْإِحْسَٰنِ إِلَّا ٱلْإِحْسَٰنُ",
+      "transliteration": "Hal jazaaa'ul ihsaani illal ihsaan",
+      "translation": {
+        "id": "Tidak ada balasan kebaikan kecuali kebaikan (pula)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4961.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 61,
+      "global_number": 4962,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4962.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 62,
+      "global_number": 4963,
+      "juz": 27,
+      "page": 533,
+      "arabic": "وَمِن دُونِهِمَا جَنَّتَانِ",
+      "transliteration": "Wa min doonihimaa jannataan",
+      "translation": {
+        "id": "Dan selain dari dua surga itu ada dua surga lagi"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4963.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 63,
+      "global_number": 4964,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4964.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 64,
+      "global_number": 4965,
+      "juz": 27,
+      "page": 533,
+      "arabic": "مُدْهَآمَّتَانِ",
+      "transliteration": "Mudhaaammataan",
+      "translation": {
+        "id": "Kedua surga itu (kelihatan) hijau tua warnanya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4965.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 65,
+      "global_number": 4966,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4966.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 66,
+      "global_number": 4967,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ",
+      "transliteration": "Feehimaa 'aynaani nad daakhataan",
+      "translation": {
+        "id": "Di dalam kedua surga itu ada dua buah mata air yang memancar."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4967.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 67,
+      "global_number": 4968,
+      "juz": 27,
+      "page": 533,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4968.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 68,
+      "global_number": 4969,
+      "juz": 27,
+      "page": 534,
+      "arabic": "فِيهِمَا فَٰكِهَةٌۭ وَنَخْلٌۭ وَرُمَّانٌۭ",
+      "transliteration": "Feehimaa faakihatunw wa nakhlunw wa rummaan",
+      "translation": {
+        "id": "Di dalam keduanya (ada macam-macam) buah-buahan dan kurma serta delima."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4969.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 69,
+      "global_number": 4970,
+      "juz": 27,
+      "page": 534,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4970.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 70,
+      "global_number": 4971,
+      "juz": 27,
+      "page": 534,
+      "arabic": "فِيهِنَّ خَيْرَٰتٌ حِسَانٌۭ",
+      "transliteration": "Feehinna khairaatun hisaan",
+      "translation": {
+        "id": "Di dalam surga itu ada bidadari-bidadari yang baik-baik lagi cantik-cantik."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4971.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 71,
+      "global_number": 4972,
+      "juz": 27,
+      "page": 534,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4972.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 72,
+      "global_number": 4973,
+      "juz": 27,
+      "page": 534,
+      "arabic": "حُورٌۭ مَّقْصُورَٰتٌۭ فِى ٱلْخِيَامِ",
+      "transliteration": "Hoorum maqsooraatun fil khiyaam",
+      "translation": {
+        "id": "(Bidadari-bidadari) yang jelita, putih bersih, dipingit dalam rumah."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4973.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 73,
+      "global_number": 4974,
+      "juz": 27,
+      "page": 534,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4974.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 74,
+      "global_number": 4975,
+      "juz": 27,
+      "page": 534,
+      "arabic": "لَمْ يَطْمِثْهُنَّ إِنسٌۭ قَبْلَهُمْ وَلَا جَآنٌّۭ",
+      "transliteration": "Lam yatmis hunna insun qablahum wa laa jaaann",
+      "translation": {
+        "id": "Mereka tidak pernah disentuh oleh manusia sebelum mereka (penghuni-penghuni surga yang menjadi suami mereka), dan tidak pula oleh jin."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4975.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 75,
+      "global_number": 4976,
+      "juz": 27,
+      "page": 534,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4976.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 76,
+      "global_number": 4977,
+      "juz": 27,
+      "page": 534,
+      "arabic": "مُتَّكِـِٔينَ عَلَىٰ رَفْرَفٍ خُضْرٍۢ وَعَبْقَرِىٍّ حِسَانٍۢ",
+      "transliteration": "Muttaki'eena 'alaa rafratin khudrinw wa 'abqariyyin hisaan",
+      "translation": {
+        "id": "Mereka bertelekan pada bantal-bantal yang hijau dan permadani-permadani yang indah."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4977.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 77,
+      "global_number": 4978,
+      "juz": 27,
+      "page": 534,
+      "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+      "transliteration": "Fabi ayyi aalaaa'i Rabbikumaa tukazzibaan.",
+      "translation": {
+        "id": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4978.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 78,
+      "global_number": 4979,
+      "juz": 27,
+      "page": 534,
+      "arabic": "تَبَٰرَكَ ٱسْمُ رَبِّكَ ذِى ٱلْجَلَٰلِ وَٱلْإِكْرَامِ",
+      "transliteration": "Tabaarakasmu Rabbika Zil-Jalaali wal-Ikraam",
+      "translation": {
+        "id": "Maha Agung nama Tuhanmu Yang Mempunyai Kebesaran dan Karunia."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4979.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

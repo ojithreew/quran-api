@@ -1,0 +1,68 @@
+{
+  "number": 108,
+  "name": "Al-Kawthar",
+  "name_arabic": "سُورَةُ الكَوۡثَرِ",
+  "meaning": "Abundance",
+  "revelation": "Makkiyah",
+  "total_verses": 3,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 602,
+  "page_end": 602,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6205,
+      "juz": 30,
+      "page": 602,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِنَّآ أَعْطَيْنَٰكَ ٱلْكَوْثَرَ",
+      "transliteration": "Innaa a'taina kal kauthar",
+      "translation": {
+        "id": "Sesungguhnya Kami telah memberikan kepadamu nikmat yang banyak."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6205.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6206,
+      "juz": 30,
+      "page": 602,
+      "arabic": "فَصَلِّ لِرَبِّكَ وَٱنْحَرْ",
+      "transliteration": "Fa salli li rabbika wanhar",
+      "translation": {
+        "id": "Maka dirikanlah shalat karena Tuhanmu; dan berkorbanlah."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6206.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6207,
+      "juz": 30,
+      "page": 602,
+      "arabic": "إِنَّ شَانِئَكَ هُوَ ٱلْأَبْتَرُ",
+      "transliteration": "Inna shani-aka huwal abtar",
+      "translation": {
+        "id": "Sesungguhnya orang-orang yang membenci kamu dialah yang terputus."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6207.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "number": 102,
+  "name": "At-Takaathur",
+  "name_arabic": "سُورَةُ التَّكَاثُرِ",
+  "meaning": "Competition",
+  "revelation": "Makkiyah",
+  "total_verses": 8,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 600,
+  "page_end": 600,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6169,
+      "juz": 30,
+      "page": 600,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ أَلْهَىٰكُمُ ٱلتَّكَاثُرُ",
+      "transliteration": "Al haaku mut takathur",
+      "translation": {
+        "id": "Bermegah-megahan telah melalaikan kamu,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6169.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6170,
+      "juz": 30,
+      "page": 600,
+      "arabic": "حَتَّىٰ زُرْتُمُ ٱلْمَقَابِرَ",
+      "transliteration": "Hatta zurtumul-maqaabir",
+      "translation": {
+        "id": "sampai kamu masuk ke dalam kubur."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6170.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6171,
+      "juz": 30,
+      "page": 600,
+      "arabic": "كَلَّا سَوْفَ تَعْلَمُونَ",
+      "transliteration": "Kalla sawfa ta'lamoon",
+      "translation": {
+        "id": "Janganlah begitu, kelak kamu akan mengetahui (akibat perbuatanmu itu),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6171.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6172,
+      "juz": 30,
+      "page": 600,
+      "arabic": "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "transliteration": "Thumma kalla sawfa ta'lamoon",
+      "translation": {
+        "id": "dan janganlah begitu, kelak kamu akan mengetahui."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6172.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 6173,
+      "juz": 30,
+      "page": 600,
+      "arabic": "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ ٱلْيَقِينِ",
+      "transliteration": "Kalla law ta'lamoona 'ilmal yaqeen",
+      "translation": {
+        "id": "Janganlah begitu, jika kamu mengetahui dengan pengetahuan yang yakin,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6173.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 6174,
+      "juz": 30,
+      "page": 600,
+      "arabic": "لَتَرَوُنَّ ٱلْجَحِيمَ",
+      "transliteration": "Latara-wun nal jaheem",
+      "translation": {
+        "id": "niscaya kamu benar-benar akan melihat neraka Jahiim,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6174.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 6175,
+      "juz": 30,
+      "page": 600,
+      "arabic": "ثُمَّ لَتَرَوُنَّهَا عَيْنَ ٱلْيَقِينِ",
+      "transliteration": "Thumma latara wunnaha 'ainal yaqeen",
+      "translation": {
+        "id": "dan sesungguhnya kamu benar-benar akan melihatnya dengan 'ainul yaqin."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6175.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 6176,
+      "juz": 30,
+      "page": 600,
+      "arabic": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+      "transliteration": "Thumma latus alunna yauma-izin 'anin na'eem",
+      "translation": {
+        "id": "kemudian kamu pasti akan ditanyai pada hari itu tentang kenikmatan (yang kamu megah-megahkan di dunia itu)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6176.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

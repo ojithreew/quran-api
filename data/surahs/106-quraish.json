@@ -1,0 +1,86 @@
+{
+  "number": 106,
+  "name": "Quraish",
+  "name_arabic": "سُورَةُ قُرَيۡشٍ",
+  "meaning": "Quraysh",
+  "revelation": "Makkiyah",
+  "total_verses": 4,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 602,
+  "page_end": 602,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6194,
+      "juz": 30,
+      "page": 602,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ لِإِيلَٰفِ قُرَيْشٍ",
+      "transliteration": "Li-ilaafi quraish",
+      "translation": {
+        "id": "Karena kebiasaan orang-orang Quraisy,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6194.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6195,
+      "juz": 30,
+      "page": 602,
+      "arabic": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+      "transliteration": "Elaafihim rihlatash shitaa-i wass saif",
+      "translation": {
+        "id": "(yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6195.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6196,
+      "juz": 30,
+      "page": 602,
+      "arabic": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
+      "transliteration": "Fal y'abudu rabba haazal-bait",
+      "translation": {
+        "id": "Maka hendaklah mereka menyembah Tuhan Pemilik rumah ini (Ka'bah)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6196.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6197,
+      "juz": 30,
+      "page": 602,
+      "arabic": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍۢ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+      "transliteration": "Allazi at'amahum min ju'inw-wa-aamana hum min khawf",
+      "translation": {
+        "id": "Yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari ketakutan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6197.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

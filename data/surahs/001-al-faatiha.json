@@ -1,0 +1,140 @@
+{
+  "number": 1,
+  "name": "Al-Faatiha",
+  "name_arabic": "سُورَةُ ٱلْفَاتِحَةِ",
+  "meaning": "The Opening",
+  "revelation": "Makkiyah",
+  "total_verses": 7,
+  "juz_start": 1,
+  "juz_end": 1,
+  "page_start": 1,
+  "page_end": 1,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 1,
+      "juz": 1,
+      "page": 1,
+      "arabic": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "transliteration": "Bismillaahir Rahmaanir Raheem",
+      "translation": {
+        "id": "Dengan menyebut nama Allah Yang Maha Pemurah lagi Maha Penyayang."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/1.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 2,
+      "juz": 1,
+      "page": 1,
+      "arabic": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "transliteration": "Alhamdu lillaahi Rabbil 'aalameen",
+      "translation": {
+        "id": "Segala puji bagi Allah, Tuhan semesta alam."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/2.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 3,
+      "juz": 1,
+      "page": 1,
+      "arabic": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "transliteration": "Ar-Rahmaanir-Raheem",
+      "translation": {
+        "id": "Maha Pemurah lagi Maha Penyayang."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/3.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 4,
+      "juz": 1,
+      "page": 1,
+      "arabic": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "transliteration": "Maaliki Yawmid-Deen",
+      "translation": {
+        "id": "Yang menguasai di Hari Pembalasan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/4.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 5,
+      "juz": 1,
+      "page": 1,
+      "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "transliteration": "Iyyaaka na'budu wa lyyaaka nasta'een",
+      "translation": {
+        "id": "Hanya Engkaulah yang kami sembah, dan hanya kepada Engkaulah kami meminta pertolongan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 6,
+      "juz": 1,
+      "page": 1,
+      "arabic": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "transliteration": "Ihdinas-Siraatal-Mustaqeem",
+      "translation": {
+        "id": "Tunjukilah kami jalan yang lurus,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 7,
+      "juz": 1,
+      "page": 1,
+      "arabic": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "transliteration": "Siraatal-lazeena an'amta 'alaihim ghayril-maghdoobi 'alaihim wa lad-daaalleen",
+      "translation": {
+        "id": "(yaitu) Jalan orang-orang yang telah Engkau beri nikmat kepada mereka; bukan (jalan) mereka yang dimurkai dan bukan (pula jalan) mereka yang sesat."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/7.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

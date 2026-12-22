@@ -1,0 +1,176 @@
+{
+  "number": 104,
+  "name": "Al-Humaza",
+  "name_arabic": "سُورَةُ الهُمَزَةِ",
+  "meaning": "The Traducer",
+  "revelation": "Makkiyah",
+  "total_verses": 9,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 601,
+  "page_end": 601,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6180,
+      "juz": 30,
+      "page": 601,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَيْلٌۭ لِّكُلِّ هُمَزَةٍۢ لُّمَزَةٍ",
+      "transliteration": "Wai lul-li kulli hu mazatil-lumaza",
+      "translation": {
+        "id": "Kecelakaanlah bagi setiap pengumpat lagi pencela,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6180.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6181,
+      "juz": 30,
+      "page": 601,
+      "arabic": "ٱلَّذِى جَمَعَ مَالًۭا وَعَدَّدَهُۥ",
+      "transliteration": "Al-lazi jama'a maalaw wa'addadah",
+      "translation": {
+        "id": "yang mengumpulkan harta dan menghitung-hitung,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6181.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6182,
+      "juz": 30,
+      "page": 601,
+      "arabic": "يَحْسَبُ أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ",
+      "transliteration": "Yahsabu anna maalahu akhladah",
+      "translation": {
+        "id": "dia mengira bahwa hartanya itu dapat mengkekalkannya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6182.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6183,
+      "juz": 30,
+      "page": 601,
+      "arabic": "كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ",
+      "transliteration": "Kalla layum ba zanna fil hutamah",
+      "translation": {
+        "id": "sekali-kali tidak! Sesungguhnya dia benar-benar akan dilemparkan ke dalam Huthamah."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6183.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 6184,
+      "juz": 30,
+      "page": 601,
+      "arabic": "وَمَآ أَدْرَىٰكَ مَا ٱلْحُطَمَةُ",
+      "transliteration": "Wa maa adraaka mal-hutamah",
+      "translation": {
+        "id": "Dan tahukah kamu apa Huthamah itu?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6184.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 6185,
+      "juz": 30,
+      "page": 601,
+      "arabic": "نَارُ ٱللَّهِ ٱلْمُوقَدَةُ",
+      "transliteration": "Narul laahil-mooqada",
+      "translation": {
+        "id": "(yaitu) api (yang disediakan) Allah yang dinyalakan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6185.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 6186,
+      "juz": 30,
+      "page": 601,
+      "arabic": "ٱلَّتِى تَطَّلِعُ عَلَى ٱلْأَفْـِٔدَةِ",
+      "transliteration": "Al latee tat tali'u 'alalafidah",
+      "translation": {
+        "id": "yang (membakar) sampai ke hati."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6186.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 6187,
+      "juz": 30,
+      "page": 601,
+      "arabic": "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌۭ",
+      "transliteration": "Innaha 'alaihim mu'sada",
+      "translation": {
+        "id": "Sesungguhnya api itu ditutup rapat atas mereka,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6187.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 6188,
+      "juz": 30,
+      "page": 601,
+      "arabic": "فِى عَمَدٍۢ مُّمَدَّدَةٍۭ",
+      "transliteration": "Fee 'amadim-mu mad dadah",
+      "translation": {
+        "id": "(sedang mereka itu) diikat pada tiang-tiang yang panjang."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6188.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "number": 111,
+  "name": "Al-Masad",
+  "name_arabic": "سُورَةُ المَسَدِ",
+  "meaning": "The Palm Fibre",
+  "revelation": "Makkiyah",
+  "total_verses": 5,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 603,
+  "page_end": 603,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6217,
+      "juz": 30,
+      "page": 603,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+      "transliteration": "Tab bat yadaa abee Lahabinw-wa tabb",
+      "translation": {
+        "id": "Binasalah kedua tangan Abu Lahab dan sesungguhnya dia akan binasa."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6217.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6218,
+      "juz": 30,
+      "page": 603,
+      "arabic": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+      "transliteration": "Maa aghna 'anhu maaluhu wa ma kasab",
+      "translation": {
+        "id": "Tidaklah berfaedah kepadanya harta bendanya dan apa yang ia usahakan."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6218.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6219,
+      "juz": 30,
+      "page": 603,
+      "arabic": "سَيَصْلَىٰ نَارًۭا ذَاتَ لَهَبٍۢ",
+      "transliteration": "Sa yas laa naran zaata lahab",
+      "translation": {
+        "id": "Kelak dia akan masuk ke dalam api yang bergejolak."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6219.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6220,
+      "juz": 30,
+      "page": 603,
+      "arabic": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+      "transliteration": "Wam ra-atuh hamma latal-hatab",
+      "translation": {
+        "id": "Dan (begitu pula) istrinya, pembawa kayu bakar."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6220.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 6221,
+      "juz": 30,
+      "page": 603,
+      "arabic": "فِى جِيدِهَا حَبْلٌۭ مِّن مَّسَدٍۭ",
+      "transliteration": "Fee jeediha hab lum mim-masad",
+      "translation": {
+        "id": "Yang di lehernya ada tali dari sabut."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6221.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

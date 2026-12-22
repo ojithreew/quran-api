@@ -1,0 +1,68 @@
+{
+  "number": 103,
+  "name": "Al-Asr",
+  "name_arabic": "سُورَةُ العَصۡرِ",
+  "meaning": "The Declining Day, Epoch",
+  "revelation": "Makkiyah",
+  "total_verses": 3,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 601,
+  "page_end": 601,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6177,
+      "juz": 30,
+      "page": 601,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْعَصْرِ",
+      "transliteration": "Wal' asr",
+      "translation": {
+        "id": "Demi masa."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6177.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6178,
+      "juz": 30,
+      "page": 601,
+      "arabic": "إِنَّ ٱلْإِنسَٰنَ لَفِى خُسْرٍ",
+      "transliteration": "Innal insaana lafee khusr",
+      "translation": {
+        "id": "Sesungguhnya manusia itu benar-benar dalam kerugian,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6178.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6179,
+      "juz": 30,
+      "page": 601,
+      "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+      "transliteration": "Il lal lazeena aamanu wa 'amilus saali haati wa tawa saw bil haqqi wa tawa saw bis sabr",
+      "translation": {
+        "id": "kecuali orang-orang yang beriman dan mengerjakan amal saleh dan nasehat menasehati supaya mentaati kebenaran dan nasehat menasehati supaya menetapi kesabaran."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6179.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

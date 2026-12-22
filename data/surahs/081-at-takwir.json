@@ -1,0 +1,536 @@
+{
+  "number": 81,
+  "name": "At-Takwir",
+  "name_arabic": "سُورَةُ التَّكۡوِيرِ",
+  "meaning": "The Overthrowing",
+  "revelation": "Makkiyah",
+  "total_verses": 29,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 586,
+  "page_end": 586,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 5801,
+      "juz": 30,
+      "page": 586,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا ٱلشَّمْسُ كُوِّرَتْ",
+      "transliteration": "Izash shamsu kuwwirat",
+      "translation": {
+        "id": "Apabila matahari digulung,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5801.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 5802,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلنُّجُومُ ٱنكَدَرَتْ",
+      "transliteration": "Wa izan nujoomun kadarat",
+      "translation": {
+        "id": "dan apabila bintang-bintang berjatuhan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5802.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 5803,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلْجِبَالُ سُيِّرَتْ",
+      "transliteration": "Wa izal jibaalu suyyirat",
+      "translation": {
+        "id": "dan apabila gunung-gunung dihancurkan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5803.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 5804,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلْعِشَارُ عُطِّلَتْ",
+      "transliteration": "Wa izal 'ishaaru 'uttilat",
+      "translation": {
+        "id": "dan apabila unta-unta yang bunting ditinggalkan (tidak diperdulikan)"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5804.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 5805,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلْوُحُوشُ حُشِرَتْ",
+      "transliteration": "Wa izal wuhooshu hushirat",
+      "translation": {
+        "id": "dan apabila binatang-binatang liar dikumpulkan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5805.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 5806,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلْبِحَارُ سُجِّرَتْ",
+      "transliteration": "Wa izal bihaaru sujjirat",
+      "translation": {
+        "id": "dan apabila lautan dijadikan meluap"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5806.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 5807,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ",
+      "transliteration": "Wa izan nufoosu zuwwijat",
+      "translation": {
+        "id": "dan apabila ruh-ruh dipertemukan (dengan tubuh)"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5807.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 5808,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ",
+      "transliteration": "Wa izal maw'oodatu su'ilat",
+      "translation": {
+        "id": "dan apabila bayi-bayi perempuan yang dikubur hidup-hidup ditanya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5808.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 5809,
+      "juz": 30,
+      "page": 586,
+      "arabic": "بِأَىِّ ذَنۢبٍۢ قُتِلَتْ",
+      "transliteration": "Bi ayyi zambin qutilat",
+      "translation": {
+        "id": "karena dosa apakah dia dibunuh,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5809.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 10,
+      "global_number": 5810,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلصُّحُفُ نُشِرَتْ",
+      "transliteration": "Wa izas suhufu nushirat",
+      "translation": {
+        "id": "dan apabila catatan-catatan (amal perbuatan manusia) dibuka,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5810.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 11,
+      "global_number": 5811,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلسَّمَآءُ كُشِطَتْ",
+      "transliteration": "Wa izas samaaa'u kushitat",
+      "translation": {
+        "id": "dan apabila langit dilenyapkan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5811.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 12,
+      "global_number": 5812,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ",
+      "transliteration": "Wa izal jaheemu su'-'irat",
+      "translation": {
+        "id": "dan apabila neraka Jahim dinyalakan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5812.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 13,
+      "global_number": 5813,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ",
+      "transliteration": "Wa izal jannatu uzlifat",
+      "translation": {
+        "id": "dan apabila surga didekatkan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5813.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 14,
+      "global_number": 5814,
+      "juz": 30,
+      "page": 586,
+      "arabic": "عَلِمَتْ نَفْسٌۭ مَّآ أَحْضَرَتْ",
+      "transliteration": "'Alimat nafsum maaa ahdarat",
+      "translation": {
+        "id": "maka tiap-tiap jiwa akan mengetahui apa yang telah dikerjakannya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5814.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 15,
+      "global_number": 5815,
+      "juz": 30,
+      "page": 586,
+      "arabic": "فَلَآ أُقْسِمُ بِٱلْخُنَّسِ",
+      "transliteration": "Falaaa uqsimu bil khunnas",
+      "translation": {
+        "id": "Sungguh, Aku bersumpah dengan bintang-bintang,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5815.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 16,
+      "global_number": 5816,
+      "juz": 30,
+      "page": 586,
+      "arabic": "ٱلْجَوَارِ ٱلْكُنَّسِ",
+      "transliteration": "Al jawaaril kunnas",
+      "translation": {
+        "id": "yang beredar dan terbenam,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5816.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 17,
+      "global_number": 5817,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَٱلَّيْلِ إِذَا عَسْعَسَ",
+      "transliteration": "Wallaili izaa 'as'as",
+      "translation": {
+        "id": "demi malam apabila telah hampir meninggalkan gelapnya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5817.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 18,
+      "global_number": 5818,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَٱلصُّبْحِ إِذَا تَنَفَّسَ",
+      "transliteration": "Wassubhi izaa tanaffas",
+      "translation": {
+        "id": "dan demi subuh apabila fajarnya mulai menyingsing,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5818.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 19,
+      "global_number": 5819,
+      "juz": 30,
+      "page": 586,
+      "arabic": "إِنَّهُۥ لَقَوْلُ رَسُولٍۢ كَرِيمٍۢ",
+      "transliteration": "Innahoo laqawlu rasoolin kareem",
+      "translation": {
+        "id": "sesungguhnya Al Quran itu benar-benar firman (Allah yang dibawa oleh) utusan yang mulia (Jibril),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5819.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 20,
+      "global_number": 5820,
+      "juz": 30,
+      "page": 586,
+      "arabic": "ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍۢ",
+      "transliteration": "Zee quwwatin 'inda zil 'arshi makeen",
+      "translation": {
+        "id": "yang mempunyai kekuatan, yang mempunyai kedudukan tinggi di sisi Allah yang mempunyai 'Arsy,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5820.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 21,
+      "global_number": 5821,
+      "juz": 30,
+      "page": 586,
+      "arabic": "مُّطَاعٍۢ ثَمَّ أَمِينٍۢ",
+      "transliteration": "Mutaa'in samma ameen",
+      "translation": {
+        "id": "yang ditaati di sana (di alam malaikat) lagi dipercaya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5821.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 22,
+      "global_number": 5822,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَمَا صَاحِبُكُم بِمَجْنُونٍۢ",
+      "transliteration": "Wa maa saahibukum bimajnoon",
+      "translation": {
+        "id": "Dan temanmu (Muhammad) itu bukanlah sekali-kali orang yang gila."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5822.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 23,
+      "global_number": 5823,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَلَقَدْ رَءَاهُ بِٱلْأُفُقِ ٱلْمُبِينِ",
+      "transliteration": "Wa laqad ra aahu bilufuqil mubeen",
+      "translation": {
+        "id": "Dan sesungguhnya Muhammad itu melihat Jibril di ufuk yang terang."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5823.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 24,
+      "global_number": 5824,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَمَا هُوَ عَلَى ٱلْغَيْبِ بِضَنِينٍۢ",
+      "transliteration": "Wa maa huwa 'alal ghaibi bidaneen",
+      "translation": {
+        "id": "Dan dia (Muhammad) bukanlah orang yang bakhil untuk menerangkan yang ghaib."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5824.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 25,
+      "global_number": 5825,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَمَا هُوَ بِقَوْلِ شَيْطَٰنٍۢ رَّجِيمٍۢ",
+      "transliteration": "Wa maa huwa biqawli shaitaanir rajeem",
+      "translation": {
+        "id": "Dan Al Quran itu bukanlah perkataan syaitan yang terkutuk,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5825.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 26,
+      "global_number": 5826,
+      "juz": 30,
+      "page": 586,
+      "arabic": "فَأَيْنَ تَذْهَبُونَ",
+      "transliteration": "Fa ayna tazhaboon",
+      "translation": {
+        "id": "maka ke manakah kamu akan pergi?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5826.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 27,
+      "global_number": 5827,
+      "juz": 30,
+      "page": 586,
+      "arabic": "إِنْ هُوَ إِلَّا ذِكْرٌۭ لِّلْعَٰلَمِينَ",
+      "transliteration": "In huwa illaa zikrul lil'aalameen",
+      "translation": {
+        "id": "Al Quran itu tiada lain hanyalah peringatan bagi semesta alam,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5827.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 28,
+      "global_number": 5828,
+      "juz": 30,
+      "page": 586,
+      "arabic": "لِمَن شَآءَ مِنكُمْ أَن يَسْتَقِيمَ",
+      "transliteration": "Liman shaaa'a minkum ai yastaqeem",
+      "translation": {
+        "id": "(yaitu) bagi siapa di antara kamu yang mau menempuh jalan yang lurus."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5828.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 29,
+      "global_number": 5829,
+      "juz": 30,
+      "page": 586,
+      "arabic": "وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَٰلَمِينَ",
+      "transliteration": "Wa maa tashaaa'oona illaaa ai yashaaa 'al laahu Rabbul 'Aalameen",
+      "translation": {
+        "id": "Dan kamu tidak dapat menghendaki (menempuh jalan itu) kecuali apabila dikehendaki Allah, Tuhan semesta alam."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/5829.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}

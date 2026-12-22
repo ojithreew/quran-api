@@ -1,0 +1,356 @@
+{
+  "number": 96,
+  "name": "Al-Alaq",
+  "name_arabic": "سُورَةُ العَلَقِ",
+  "meaning": "The Clot",
+  "revelation": "Makkiyah",
+  "total_verses": 19,
+  "juz_start": 30,
+  "juz_end": 30,
+  "page_start": 597,
+  "page_end": 597,
+  "verses": [
+    {
+      "number": 1,
+      "global_number": 6107,
+      "juz": 30,
+      "page": 597,
+      "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+      "transliteration": "Iqra bismi rab bikal lazee khalaq",
+      "translation": {
+        "id": "Bacalah dengan (menyebut) nama Tuhanmu Yang menciptakan,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6107.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 2,
+      "global_number": 6108,
+      "juz": 30,
+      "page": 597,
+      "arabic": "خَلَقَ ٱلْإِنسَٰنَ مِنْ عَلَقٍ",
+      "transliteration": "Khalaqal insaana min 'alaq",
+      "translation": {
+        "id": "Dia telah menciptakan manusia dari segumpal darah."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6108.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 3,
+      "global_number": 6109,
+      "juz": 30,
+      "page": 597,
+      "arabic": "ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ",
+      "transliteration": "Iqra wa rab bukal akram",
+      "translation": {
+        "id": "Bacalah, dan Tuhanmulah Yang Maha Pemurah,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6109.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 4,
+      "global_number": 6110,
+      "juz": 30,
+      "page": 597,
+      "arabic": "ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ",
+      "transliteration": "Al lazee 'allama bil qalam",
+      "translation": {
+        "id": "Yang mengajar (manusia) dengan perantaran kalam,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6110.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 5,
+      "global_number": 6111,
+      "juz": 30,
+      "page": 597,
+      "arabic": "عَلَّمَ ٱلْإِنسَٰنَ مَا لَمْ يَعْلَمْ",
+      "transliteration": "'Al lamal insaana ma lam y'alam",
+      "translation": {
+        "id": "Dia mengajar kepada manusia apa yang tidak diketahuinya."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6111.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 6,
+      "global_number": 6112,
+      "juz": 30,
+      "page": 597,
+      "arabic": "كَلَّآ إِنَّ ٱلْإِنسَٰنَ لَيَطْغَىٰٓ",
+      "transliteration": "Kallaa innal insaana layatghaa",
+      "translation": {
+        "id": "Ketahuilah! Sesungguhnya manusia benar-benar melampaui batas,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6112.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 7,
+      "global_number": 6113,
+      "juz": 30,
+      "page": 597,
+      "arabic": "أَن رَّءَاهُ ٱسْتَغْنَىٰٓ",
+      "transliteration": "Ar-ra aahus taghnaa",
+      "translation": {
+        "id": "karena dia melihat dirinya serba cukup."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6113.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 8,
+      "global_number": 6114,
+      "juz": 30,
+      "page": 597,
+      "arabic": "إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ",
+      "transliteration": "Innna ilaa rabbikar ruj'aa",
+      "translation": {
+        "id": "Sesungguhnya hanya kepada Tuhanmulah kembali(mu)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6114.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 9,
+      "global_number": 6115,
+      "juz": 30,
+      "page": 597,
+      "arabic": "أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ",
+      "transliteration": "Ara-aital lazee yanhaa",
+      "translation": {
+        "id": "Bagaimana pendapatmu tentang orang yang melarang,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6115.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 10,
+      "global_number": 6116,
+      "juz": 30,
+      "page": 597,
+      "arabic": "عَبْدًا إِذَا صَلَّىٰٓ",
+      "transliteration": "'Abdan iza sallaa",
+      "translation": {
+        "id": "seorang hamba ketika mengerjakan shalat,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6116.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 11,
+      "global_number": 6117,
+      "juz": 30,
+      "page": 597,
+      "arabic": "أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ",
+      "transliteration": "Ara-aita in kana 'alal hudaa",
+      "translation": {
+        "id": "bagaimana pendapatmu jika orang yang melarang itu berada di atas kebenaran,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6117.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 12,
+      "global_number": 6118,
+      "juz": 30,
+      "page": 597,
+      "arabic": "أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ",
+      "transliteration": "Au amara bit taqwaa",
+      "translation": {
+        "id": "atau dia menyuruh bertakwa (kepada Allah)?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6118.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 13,
+      "global_number": 6119,
+      "juz": 30,
+      "page": 597,
+      "arabic": "أَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ",
+      "transliteration": "Ara-aita in kaz zaba wa ta walla",
+      "translation": {
+        "id": "Bagaimana pendapatmu jika orang yang melarang itu mendustakan dan berpaling?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6119.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 14,
+      "global_number": 6120,
+      "juz": 30,
+      "page": 597,
+      "arabic": "أَلَمْ يَعْلَم بِأَنَّ ٱللَّهَ يَرَىٰ",
+      "transliteration": "Alam y'alam bi-an nal lahaa yaraa",
+      "translation": {
+        "id": "Tidaklah dia mengetahui bahwa sesungguhnya Allah melihat segala perbuatannya?"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6120.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 15,
+      "global_number": 6121,
+      "juz": 30,
+      "page": 597,
+      "arabic": "كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًۢا بِٱلنَّاصِيَةِ",
+      "transliteration": "Kalla la illam yantahi la nasfa'am bin nasiyah",
+      "translation": {
+        "id": "Ketahuilah, sungguh jika dia tidak berhenti (berbuat demikian) niscaya Kami tarik ubun-ubunnya,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6121.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 16,
+      "global_number": 6122,
+      "juz": 30,
+      "page": 597,
+      "arabic": "نَاصِيَةٍۢ كَٰذِبَةٍ خَاطِئَةٍۢ",
+      "transliteration": "Nasiyatin kazi batin khaatiyah",
+      "translation": {
+        "id": "(yaitu) ubun-ubun orang yang mendustakan lagi durhaka."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6122.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 17,
+      "global_number": 6123,
+      "juz": 30,
+      "page": 597,
+      "arabic": "فَلْيَدْعُ نَادِيَهُۥ",
+      "transliteration": "Fal yad'u naadiyah",
+      "translation": {
+        "id": "Maka biarlah dia memanggil golongannya (untuk menolongnya),"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6123.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 18,
+      "global_number": 6124,
+      "juz": 30,
+      "page": 597,
+      "arabic": "سَنَدْعُ ٱلزَّبَانِيَةَ",
+      "transliteration": "Sanad 'uz zabaaniyah",
+      "translation": {
+        "id": "kelak Kami akan memanggil malaikat Zabaniyah,"
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6124.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    },
+    {
+      "number": 19,
+      "global_number": 6125,
+      "juz": 30,
+      "page": 597,
+      "arabic": "كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩",
+      "transliteration": "Kalla; la tuti'hu wasjud waqtarib",
+      "translation": {
+        "id": "sekali-kali jangan, janganlah kamu patuh kepadanya; dan sujudlah dan dekatkanlah (dirimu kepada Tuhan)."
+      },
+      "audio": {
+        "url": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/6125.mp3",
+        "reciter": "Mishary Rashid Alafasy",
+        "riwayah": null,
+        "format": "mp3",
+        "duration_seconds": null
+      }
+    }
+  ]
+}
