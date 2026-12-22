@@ -1,0 +1,992 @@
+[
+  {
+    "id": 1,
+    "slug": "ar-rahmaan",
+    "title": "Ar Rahmaan",
+    "arabic": "الرَّحْمَنُ",
+    "latin": "Ar Rahmaan",
+    "translation": "Maha Pengasih",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/1.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 2,
+    "slug": "ar-raheem",
+    "title": "Ar Raheem",
+    "arabic": "الرَّحِيمُ",
+    "latin": "Ar Raheem",
+    "translation": "Maha Penyayang",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/2.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 3,
+    "slug": "al-malik",
+    "title": "Al Malik",
+    "arabic": "الْمَلِكُ",
+    "latin": "Al Malik",
+    "translation": "Maha Merajai",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/3.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 4,
+    "slug": "al-quddus",
+    "title": "Al Quddus",
+    "arabic": "الْقُدُّوسُ",
+    "latin": "Al Quddus",
+    "translation": "Mahasuci",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/4.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 5,
+    "slug": "as-salaam",
+    "title": "As Salaam",
+    "arabic": "السَّلاَمُ",
+    "latin": "As Salaam",
+    "translation": "Maha Memberi Keselamatan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/5.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 6,
+    "slug": "al-mu-min",
+    "title": "Al Mu'min",
+    "arabic": "الْمُؤْمِنُ",
+    "latin": "Al Mu'min",
+    "translation": "Maha Memberi Keamanan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/6.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 7,
+    "slug": "al-muhaymin",
+    "title": "Al Muhaymin",
+    "arabic": "الْمُهَيْمِنُ",
+    "latin": "Al Muhaymin",
+    "translation": "Maha Memelihara",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/7.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 8,
+    "slug": "al-azeez",
+    "title": "Al Azeez",
+    "arabic": "الْعَزِيزُ",
+    "latin": "Al Azeez",
+    "translation": "Maha Perkasa",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/8.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 9,
+    "slug": "al-jabbaar",
+    "title": "Al Jabbaar",
+    "arabic": "الْجَبَّارُ",
+    "latin": "Al Jabbaar",
+    "translation": "Maha Memaksa",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/9.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 10,
+    "slug": "al-mutakabbir",
+    "title": "Al Mutakabbir",
+    "arabic": "الْمُتَكَبِّرُ",
+    "latin": "Al Mutakabbir",
+    "translation": "Maha Megah",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/10.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 11,
+    "slug": "al-khaaliq",
+    "title": "Al Khaaliq",
+    "arabic": "الْخَالِقُ",
+    "latin": "Al Khaaliq",
+    "translation": "Maha Pencipta",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/11.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 12,
+    "slug": "al-baari",
+    "title": "Al Baari",
+    "arabic": "الْبَارِئُ",
+    "latin": "Al Baari",
+    "translation": "Maha Mengadakan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/12.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 13,
+    "slug": "al-musawwir",
+    "title": "Al Musawwir",
+    "arabic": "الْمُصَوِّرُ",
+    "latin": "Al Musawwir",
+    "translation": "Maha Membentuk Rupa",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/13.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 14,
+    "slug": "al-ghaffaar",
+    "title": "Al Ghaffaar",
+    "arabic": "الْغَفَّارُ",
+    "latin": "Al Ghaffaar",
+    "translation": "Maha Pengampun",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/14.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 15,
+    "slug": "al-qahhaar",
+    "title": "Al Qahhaar",
+    "arabic": "الْقَهَّارُ",
+    "latin": "Al Qahhaar",
+    "translation": "Maha Mengalahkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/15.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 16,
+    "slug": "al-wahhaab",
+    "title": "Al Wahhaab",
+    "arabic": "الْوَهَّابُ",
+    "latin": "Al Wahhaab",
+    "translation": "Maha Pemberi Karunia",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/16.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 17,
+    "slug": "ar-razzaaq",
+    "title": "Ar Razzaaq",
+    "arabic": "الرَّزَّاقُ",
+    "latin": "Ar Razzaaq",
+    "translation": "Maha Pemberi Rezeki",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/17.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 18,
+    "slug": "al-fattaah",
+    "title": "Al Fattaah",
+    "arabic": "الْفَتَّاحُ",
+    "latin": "Al Fattaah",
+    "translation": "Maha Pembuka",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/18.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 19,
+    "slug": "al-aleem",
+    "title": "Al 'Aleem",
+    "arabic": "اَلْعَلِيْمُ",
+    "latin": "Al 'Aleem",
+    "translation": "Maha Mengetahui",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/19.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 20,
+    "slug": "al-qaabid",
+    "title": "Al Qaabid",
+    "arabic": "الْقَابِضُ",
+    "latin": "Al Qaabid",
+    "translation": "Maha Menyempitkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/20.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 21,
+    "slug": "al-baasit",
+    "title": "Al Baasit",
+    "arabic": "الْبَاسِطُ",
+    "latin": "Al Baasit",
+    "translation": "Maha Melapangkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/21.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 22,
+    "slug": "al-khaafid",
+    "title": "Al Khaafid",
+    "arabic": "الْخَافِضُ",
+    "latin": "Al Khaafid",
+    "translation": "Maha Merendahkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/22.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 23,
+    "slug": "ar-raafi",
+    "title": "Ar Raafi'",
+    "arabic": "الرَّافِعُ",
+    "latin": "Ar Raafi'",
+    "translation": "Maha Meninggikan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/23.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 24,
+    "slug": "al-mu-iz",
+    "title": "Al Mu'iz",
+    "arabic": "الْمُعِزُّ",
+    "latin": "Al Mu'iz",
+    "translation": "Maha Memuliakan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/24.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 25,
+    "slug": "al-mudhil",
+    "title": "Al Mudhil",
+    "arabic": "المُذِلُّ",
+    "latin": "Al Mudhil",
+    "translation": "Maha Menghinakan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/25.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 26,
+    "slug": "as-samee",
+    "title": "As Samee'",
+    "arabic": "السَّمِيعُ",
+    "latin": "As Samee'",
+    "translation": "Maha Mendengar",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/26.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 27,
+    "slug": "al-baseer",
+    "title": "Al Baseer",
+    "arabic": "الْبَصِيرُ",
+    "latin": "Al Baseer",
+    "translation": "Maha Melihat",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/27.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 28,
+    "slug": "al-hakam",
+    "title": "Al Hakam",
+    "arabic": "الْحَكَمُ",
+    "latin": "Al Hakam",
+    "translation": "Maha Menetapkan Hukum",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/28.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 29,
+    "slug": "al-adl",
+    "title": "Al 'Adl",
+    "arabic": "الْعَدْلُ",
+    "latin": "Al 'Adl",
+    "translation": "Maha Adil",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/29.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 30,
+    "slug": "al-lateef",
+    "title": "Al Lateef",
+    "arabic": "اللَّطِيفُ",
+    "latin": "Al Lateef",
+    "translation": "Maha Lembut",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/30.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 31,
+    "slug": "al-khabeer",
+    "title": "Al Khabeer",
+    "arabic": "الْخَبِيرُ",
+    "latin": "Al Khabeer",
+    "translation": "Maha Mengetahui Segala Sesuatu",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/31.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 32,
+    "slug": "al-haleem",
+    "title": "Al Haleem",
+    "arabic": "الْحَلِيمُ",
+    "latin": "Al Haleem",
+    "translation": "Maha Penyantun",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/32.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 33,
+    "slug": "al-azeem",
+    "title": "Al 'Azeem",
+    "arabic": "الْعَظِيمُ",
+    "latin": "Al 'Azeem",
+    "translation": "Maha Agung",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/33.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 34,
+    "slug": "al-ghafoor",
+    "title": "Al Ghafoor",
+    "arabic": "الْغَفُورُ",
+    "latin": "Al Ghafoor",
+    "translation": "Maha Pengampun",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/34.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 35,
+    "slug": "ash-shakoor",
+    "title": "Ash Shakoor",
+    "arabic": "الشَّكُورُ",
+    "latin": "Ash Shakoor",
+    "translation": "Maha Membalas Kebaikan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/35.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 36,
+    "slug": "al-aliyy",
+    "title": "Al 'Aliyy",
+    "arabic": "الْعَلِيُّ",
+    "latin": "Al 'Aliyy",
+    "translation": "Maha Tinggi",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/36.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 37,
+    "slug": "al-kabeer",
+    "title": "Al Kabeer",
+    "arabic": "الْكَبِيرُ",
+    "latin": "Al Kabeer",
+    "translation": "Maha Besar",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/37.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 38,
+    "slug": "al-hafeez",
+    "title": "Al Hafeez",
+    "arabic": "الْحَفِيظُ",
+    "latin": "Al Hafeez",
+    "translation": "Maha Menjaga",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/38.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 39,
+    "slug": "al-muqeet",
+    "title": "Al Muqeet",
+    "arabic": "المُقيِت",
+    "latin": "Al Muqeet",
+    "translation": "Maha Pemberi Kecukupan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/39.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 40,
+    "slug": "al-haseeb",
+    "title": "Al Haseeb",
+    "arabic": "الْحسِيبُ",
+    "latin": "Al Haseeb",
+    "translation": "Maha Membuat Perhitungan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/40.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 41,
+    "slug": "al-jaleel",
+    "title": "Al Jaleel",
+    "arabic": "الْجَلِيلُ",
+    "latin": "Al Jaleel",
+    "translation": "Maha Luhur",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/41.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 42,
+    "slug": "al-kareem",
+    "title": "Al Kareem",
+    "arabic": "الْكَرِيمُ",
+    "latin": "Al Kareem",
+    "translation": "Maha Pemurah",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/42.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 43,
+    "slug": "ar-raqeeb",
+    "title": "Ar Raqeeb",
+    "arabic": "الرَّقِيبُ",
+    "latin": "Ar Raqeeb",
+    "translation": "Maha Mengawasi",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/43.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 44,
+    "slug": "al-mujeeb",
+    "title": "Al Mujeeb",
+    "arabic": "الْمُجِيبُ",
+    "latin": "Al Mujeeb",
+    "translation": "Maha Mengabulkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/44.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 45,
+    "slug": "al-waasi",
+    "title": "Al Waasi'",
+    "arabic": "الْوَاسِعُ",
+    "latin": "Al Waasi'",
+    "translation": "Maha Luas",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/45.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 46,
+    "slug": "al-hakeem",
+    "title": "Al Hakeem",
+    "arabic": "الْحَكِيمُ",
+    "latin": "Al Hakeem",
+    "translation": "Maha Bijaksana",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/46.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 47,
+    "slug": "al-wudood",
+    "title": "Al Wudood",
+    "arabic": "الْوَدُودُ",
+    "latin": "Al Wudood",
+    "translation": "Maha Mengasihi",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/47.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 48,
+    "slug": "al-majeed",
+    "title": "Al Majeed",
+    "arabic": "الْمَجِيدُ",
+    "latin": "Al Majeed",
+    "translation": "Maha Mulia",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/48.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 49,
+    "slug": "al-baa-ith",
+    "title": "Al Baa'ith",
+    "arabic": "الْبَاعِثُ",
+    "latin": "Al Baa'ith",
+    "translation": "Maha Membangkitkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/49.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 50,
+    "slug": "ash-shaheed",
+    "title": "Ash Shaheed",
+    "arabic": "الشَّهِيدُ",
+    "latin": "Ash Shaheed",
+    "translation": "Maha Menyaksikan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/50.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 51,
+    "slug": "al-haqq",
+    "title": "Al Haqq",
+    "arabic": "الْحَقُّ",
+    "latin": "Al Haqq",
+    "translation": "Maha Benar",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/51.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 52,
+    "slug": "al-wakeel",
+    "title": "Al Wakeel",
+    "arabic": "الْوَكِيلُ",
+    "latin": "Al Wakeel",
+    "translation": "Maha Memelihara",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/52.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 53,
+    "slug": "al-qawiyy",
+    "title": "Al Qawiyy",
+    "arabic": "الْقَوِيُّ",
+    "latin": "Al Qawiyy",
+    "translation": "Maha Kuat",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/53.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 54,
+    "slug": "al-mateen",
+    "title": "Al Mateen",
+    "arabic": "الْمَتِينُ",
+    "latin": "Al Mateen",
+    "translation": "Maha Kokoh",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/54.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 55,
+    "slug": "al-waliyy",
+    "title": "Al Waliyy",
+    "arabic": "الْوَلِيُّ",
+    "latin": "Al Waliyy",
+    "translation": "Maha Melindungi",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/55.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 56,
+    "slug": "al-hameed",
+    "title": "Al Hameed",
+    "arabic": "الْحَمِيدُ",
+    "latin": "Al Hameed",
+    "translation": "Maha Terpuji",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/56.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 57,
+    "slug": "al-muhsi",
+    "title": "Al Muhsi",
+    "arabic": "الْمُحْصِي",
+    "latin": "Al Muhsi",
+    "translation": "Maha Menghitung",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/57.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 58,
+    "slug": "al-mubdi",
+    "title": "Al Mubdi",
+    "arabic": "الْمُبْدِئُ",
+    "latin": "Al Mubdi",
+    "translation": "Maha Memulai",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/58.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 59,
+    "slug": "al-mu-eed",
+    "title": "Al Mu'eed",
+    "arabic": "الْمُعِيدُ",
+    "latin": "Al Mu'eed",
+    "translation": "Maha Mengembalikan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/59.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 60,
+    "slug": "al-muhiy",
+    "title": "Al Muhiy",
+    "arabic": "الْمُحْيِي",
+    "latin": "Al Muhiy",
+    "translation": "Maha Menghidupkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/60.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 61,
+    "slug": "al-mumeet",
+    "title": "Al Mumeet",
+    "arabic": "اَلْمُمِيتُ",
+    "latin": "Al Mumeet",
+    "translation": "Maha Mematikan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/61.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 62,
+    "slug": "al-haiyy",
+    "title": "Al Haiyy",
+    "arabic": "الْحَيُّ",
+    "latin": "Al Haiyy",
+    "translation": "Maha Hidup",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/62.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 63,
+    "slug": "al-qayyoom",
+    "title": "Al Qayyoom",
+    "arabic": "الْقَيُّومُ",
+    "latin": "Al Qayyoom",
+    "translation": "Maha Berdiri Sendiri dan Mengurus Makhluk-Nya",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/63.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 64,
+    "slug": "al-waajid",
+    "title": "Al Waajid",
+    "arabic": "الْوَاجِدُ",
+    "latin": "Al Waajid",
+    "translation": "Maha Menemukan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/64.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 65,
+    "slug": "al-maajid",
+    "title": "Al Maajid",
+    "arabic": "الْمَاجِدُ",
+    "latin": "Al Maajid",
+    "translation": "Maha Mulia",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/65.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 66,
+    "slug": "al-waahid",
+    "title": "Al Waahid",
+    "arabic": "الْواحِدُ",
+    "latin": "Al Waahid",
+    "translation": "Maha Esa",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/66.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 67,
+    "slug": "al-ahad",
+    "title": "Al Ahad",
+    "arabic": "اَلاَحَدُ",
+    "latin": "Al Ahad",
+    "translation": "Maha Tunggal",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/67.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 68,
+    "slug": "as-samad",
+    "title": "As Samad",
+    "arabic": "الصَّمَدُ",
+    "latin": "As Samad",
+    "translation": "Tempat Bergantung",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/68.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 69,
+    "slug": "al-qaadir",
+    "title": "Al Qaadir",
+    "arabic": "الْقَادِرُ",
+    "latin": "Al Qaadir",
+    "translation": "Maha Kuasa",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/69.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 70,
+    "slug": "al-muqtadir",
+    "title": "Al Muqtadir",
+    "arabic": "الْمُقْتَدِرُ",
+    "latin": "Al Muqtadir",
+    "translation": "Maha Berkuasa",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/70.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 71,
+    "slug": "al-muqaddim",
+    "title": "Al Muqaddim",
+    "arabic": "الْمُقَدِّمُ",
+    "latin": "Al Muqaddim",
+    "translation": "Maha Mendahulukan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/71.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 72,
+    "slug": "al-muakhir",
+    "title": "Al Mu’akhir",
+    "arabic": "الْمُؤَخِّرُ",
+    "latin": "Al Mu’akhir",
+    "translation": "Maha Mengakhirkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/72.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 73,
+    "slug": "al-awwal",
+    "title": "Al Awwal",
+    "arabic": "الأوَّلُ",
+    "latin": "Al Awwal",
+    "translation": "Maha Awal",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/73.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 74,
+    "slug": "al-aakhir",
+    "title": "Al Aakhir",
+    "arabic": "الآخِرُ",
+    "latin": "Al Aakhir",
+    "translation": "Maha Akhir",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/74.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 75,
+    "slug": "az-zaahir",
+    "title": "Az Zaahir",
+    "arabic": "الظَّاهِرُ",
+    "latin": "Az Zaahir",
+    "translation": "Maha Nyata",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/75.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 76,
+    "slug": "al-baatin",
+    "title": "Al Baatin",
+    "arabic": "الْبَاطِنُ",
+    "latin": "Al Baatin",
+    "translation": "Maha Tersembunyi",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/76.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 77,
+    "slug": "al-waali",
+    "title": "Al Waali",
+    "arabic": "الْوَالِي",
+    "latin": "Al Waali",
+    "translation": "Maha Memerintah",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/77.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 78,
+    "slug": "al-mutaali",
+    "title": "Al Muta’ali",
+    "arabic": "الْمُتَعَالِي",
+    "latin": "Al Muta’ali",
+    "translation": "Maha Tinggi",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/78.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 79,
+    "slug": "al-barr",
+    "title": "Al Barr",
+    "arabic": "الْبَرُّ",
+    "latin": "Al Barr",
+    "translation": "Maha Baik",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/79.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 80,
+    "slug": "at-tawwaab",
+    "title": "At Tawwaab",
+    "arabic": "التَّوَابُ",
+    "latin": "At Tawwaab",
+    "translation": "Maha Penerima Tobat",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/80.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 81,
+    "slug": "al-muntaqim",
+    "title": "Al Muntaqim",
+    "arabic": "الْمُنْتَقِمُ",
+    "latin": "Al Muntaqim",
+    "translation": "Maha Pemberi Balasan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/81.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 82,
+    "slug": "al-afuww",
+    "title": "Al Afuww",
+    "arabic": "العَفُوُّ",
+    "latin": "Al Afuww",
+    "translation": "Maha Pemaaf",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/82.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 83,
+    "slug": "ar-raoof",
+    "title": "Ar Ra’oof",
+    "arabic": "الرَّؤُوفُ",
+    "latin": "Ar Ra’oof",
+    "translation": "Maha Pengasih",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/83.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 84,
+    "slug": "maalik-ul-mulk",
+    "title": "Maalik Ul Mulk",
+    "arabic": "مَالِكُ الْمُلْكِ",
+    "latin": "Maalik Ul Mulk",
+    "translation": "Pemilik Segala Kerajaan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/84.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 85,
+    "slug": "dhu-al-jalaali-wa-al-ikraam",
+    "title": "Dhu Al Jalaali Wa Al Ikraam",
+    "arabic": "ذُوالْجَلاَلِ وَالإكْرَامِ",
+    "latin": "Dhu Al Jalaali Wa Al Ikraam",
+    "translation": "Pemilik Kebesaran dan Kemuliaan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/85.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 86,
+    "slug": "al-muqsit",
+    "title": "Al Muqsit",
+    "arabic": "الْمُقْسِطُ",
+    "latin": "Al Muqsit",
+    "translation": "Maha Adil",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/86.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 87,
+    "slug": "al-jaami",
+    "title": "Al Jaami'",
+    "arabic": "الْجَامِعُ",
+    "latin": "Al Jaami'",
+    "translation": "Maha Mengumpulkan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/87.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 88,
+    "slug": "al-ghaniyy",
+    "title": "Al Ghaniyy",
+    "arabic": "الْغَنِيُّ",
+    "latin": "Al Ghaniyy",
+    "translation": "Maha Kaya",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/88.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 89,
+    "slug": "al-mughi",
+    "title": "Al Mughi",
+    "arabic": "الْمُغْنِي",
+    "latin": "Al Mughi",
+    "translation": "Maha Pemberi Kekayaan",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/89.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 90,
+    "slug": "al-maani",
+    "title": "Al Maani'",
+    "arabic": "اَلْمَانِعُ",
+    "latin": "Al Maani'",
+    "translation": "Maha Mencegah",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/90.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 91,
+    "slug": "ad-daaarr",
+    "title": "Ad Daaarr",
+    "arabic": "الضَّارَّ",
+    "latin": "Ad Daaarr",
+    "translation": "Maha Pemberi Mudarat",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/91.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 92,
+    "slug": "an-naafi",
+    "title": "An Naafi’",
+    "arabic": "النَّافِعُ",
+    "latin": "An Naafi’",
+    "translation": "Maha Pemberi Manfaat",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/92.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 93,
+    "slug": "an-noor",
+    "title": "An Noor",
+    "arabic": "النُّورُ",
+    "latin": "An Noor",
+    "translation": "Maha Bercahaya",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/93.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 94,
+    "slug": "al-haadi",
+    "title": "Al Haadi",
+    "arabic": "الْهَادِي",
+    "latin": "Al Haadi",
+    "translation": "Maha Pemberi Petunjuk",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/94.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 95,
+    "slug": "al-badi",
+    "title": "Al Badi'",
+    "arabic": "الْبَدِيعُ",
+    "latin": "Al Badi'",
+    "translation": "Maha Pencipta tanpa Contoh Sebelumnya",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/95.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 96,
+    "slug": "al-baaqi",
+    "title": "Al Baaqi",
+    "arabic": "اَلْبَاقِي",
+    "latin": "Al Baaqi",
+    "translation": "Maha Kekal",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/96.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 97,
+    "slug": "al-waarith",
+    "title": "Al Waarith",
+    "arabic": "الْوَارِثُ",
+    "latin": "Al Waarith",
+    "translation": "Maha Pewaris",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/97.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 98,
+    "slug": "ar-rasheed",
+    "title": "Ar Rasheed",
+    "arabic": "الرَّشِيدُ",
+    "latin": "Ar Rasheed",
+    "translation": "Maha Pemberi Petunjuk yang Lurus",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/98.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  },
+  {
+    "id": 99,
+    "slug": "as-saboor",
+    "title": "As Saboor",
+    "arabic": "الصَّبُورُ",
+    "latin": "As Saboor",
+    "translation": "Maha Sabar",
+    "audio_url": "https://cdn.jsdelivr.net/gh/soachishti/Asma-ul-Husna@master/audio/99.mp3",
+    "source": "Nama Arab dan transliterasi: AlAdhan API (https://api.aladhan.com/v1/asmaAlHusna); audio: soachishti/Asma-ul-Husna (https://github.com/soachishti/Asma-ul-Husna), lisensi BSD-style; © 2013 soachishti."
+  }
+]
