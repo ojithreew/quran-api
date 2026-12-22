@@ -13,5 +13,5 @@ export function registerRoutes(app) {
   app.use("/api/juz", juzRouter);
   app.use("/api/ayahs", ayahsRouter);
   app.use("/api/search", searchRouter);
-  app.uae("/api/doa", doaRouter);
+  app.use("/api/doa", doaRouter);
 }
